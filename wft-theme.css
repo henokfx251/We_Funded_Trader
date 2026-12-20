@@ -1,0 +1,447 @@
+/* =====================================================================
+   WE FUNDED TRADER — unified design system
+   Idea: navy frames, paper works.
+   - Navy  = chrome (header, sidebar, footer, hero, auth backdrop)
+   - Paper = working surfaces (cards, tables, forms) so numbers stay readable
+   - Blue  = actions on paper     - Gold = money and achievement only
+   Load this file LAST on every page (after wft-global.css and
+   wft-layout-refresh.css). It owns colour, type, radius and shadow;
+   page files keep their own layout.
+   ===================================================================== */
+
+@font-face{
+  font-family:"Archivo Variable";font-style:normal;font-display:swap;
+  font-weight:100 900;font-stretch:62% 125%;
+  src:url("fonts/archivo-latin.woff2") format("woff2-variations");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face{
+  font-family:"Archivo Variable";font-style:normal;font-display:swap;
+  font-weight:100 900;font-stretch:62% 125%;
+  src:url("fonts/archivo-latin-ext.woff2") format("woff2-variations");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+/* Amharic (Ethiopic) falls back to Noto Sans Ethiopic automatically. */
+@font-face{
+  font-family:"Noto Sans Ethiopic Variable";font-style:normal;font-display:swap;
+  font-weight:100 900;
+  src:url("fonts/noto-sans-ethiopic.woff2") format("woff2-variations");
+  unicode-range:U+030E,U+1200-1399,U+2D80-2DDE,U+AB01-AB2E,U+1E7E0-1E7E6,U+1E7E8-1E7EB,U+1E7ED-1E7EE,U+1E7F0-1E7FE;
+}
+
+:root{
+  color-scheme:light;
+
+  /* palette */
+  --wft-navy:#0a1a33;
+  --wft-navy-2:#102445;
+  --wft-navy-3:#183259;
+  --wft-navy-line:#28436f;
+  --wft-on-navy:#e9eff8;
+  --wft-on-navy-muted:#9fb2cf;
+
+  --wft-gold:#e6b340;
+  --wft-gold-deep:#8f6a12;
+  --wft-gold-soft:#fbf1d6;
+
+  --wft-action:#155eef;
+  --wft-action-hover:#0f4bc4;
+  --wft-action-soft:#eaf1ff;
+
+  --wft-paper:#f3f5f9;
+  --wft-card:#ffffff;
+  --wft-line:#dce3ee;
+  --wft-line-strong:#c4cfdf;
+
+  --wft-ink:#0e1a2e;
+  --wft-body:#33425a;
+  --wft-muted:#5a6a82;
+
+  --wft-profit:#0f9d6b;
+  --wft-profit-soft:#e4f6ee;
+  --wft-loss:#d63d3d;
+  --wft-loss-soft:#fdeaea;
+  --wft-warn:#b7791f;
+  --wft-warn-soft:#fff4dc;
+
+  /* shape */
+  --wft-radius:14px;
+  --wft-radius-sm:10px;
+  --wft-shadow:0 1px 2px rgba(10,26,51,.05),0 8px 24px rgba(10,26,51,.06);
+  --wft-shadow-lift:0 2px 4px rgba(10,26,51,.06),0 16px 40px rgba(10,26,51,.12);
+
+  /* type */
+  --wft-font:"Archivo Variable","Archivo","Noto Sans Ethiopic Variable","Noto Sans Ethiopic",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+
+  /* aliases kept for older rules in wft-global.css and page files */
+  --wft-blue:var(--wft-action);
+  --wft-blue-hover:var(--wft-action-hover);
+  --wft-border:var(--wft-line);
+  --wft-surface:var(--wft-card);
+  --wft-soft:var(--wft-paper);
+  --wft-white:#f4f7fb;
+  --wft-muted-legacy:var(--wft-muted);
+}
+
+/* Older pages each declared their own palette. Point all of those names at
+   the unified one so every page draws from the same source. */
+:root:root{
+  --bg:var(--wft-paper);
+  --panel:var(--wft-card);
+  --panel2:var(--wft-paper);
+  --sidebar:var(--wft-navy);
+  --surface:var(--wft-card);
+  --line:var(--wft-line);
+  --border:var(--wft-line);
+  --text:var(--wft-ink);
+  --muted:var(--wft-muted);
+  --gold:var(--wft-action);
+  --gold2:var(--wft-action);
+  --gold-soft:var(--wft-action-soft);
+  --blue:var(--wft-action);
+  --blue2:var(--wft-action);
+  --green:var(--wft-profit);
+  --red:var(--wft-loss);
+  --danger:var(--wft-loss);
+  --success:var(--wft-profit);
+  --navy:var(--wft-navy);
+  --navy-2:var(--wft-navy-2);
+  --navy-3:var(--wft-navy-3);
+  --blue-light:var(--wft-action);
+  --ink:var(--wft-ink);
+  --page:var(--wft-paper);
+  --white:#fff;
+  --radius:var(--wft-radius);
+  --shadow:var(--wft-shadow);
+}
+
+/* ---------- base ---------- */
+html{background:var(--wft-paper);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html body{
+  font-family:var(--wft-font);
+  font-stretch:100%;
+  background:var(--wft-paper);
+  color:var(--wft-ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+html body :where(button,input,select,textarea){font-family:inherit}
+html body :where(h1,h2,h3,.display){
+  font-family:var(--wft-font);
+  font-stretch:108%;
+  font-weight:800;
+  letter-spacing:-.02em;
+  line-height:1.12;
+  text-wrap:balance;
+}
+html body :where(h4,h5,h6){font-family:var(--wft-font);font-weight:700;letter-spacing:-.005em}
+html body :where(p,li){text-wrap:pretty}
+html body :where(table,.stat-card,.account-size,.account-price,.total-price,.price,.amount,.balance,td,th){font-variant-numeric:tabular-nums}
+::selection{background:var(--wft-gold);color:var(--wft-navy)}
+html body a{color:var(--wft-action)}
+html body :focus-visible{outline:3px solid color-mix(in srgb,var(--wft-action) 55%,transparent);outline-offset:3px;border-radius:6px}
+html body :where(header,.sidebar,footer,.hero,.on-navy,.auth-page) :focus-visible{outline-color:var(--wft-gold)}
+
+/* gold spans inside headings were a one-word accent on every title. Keep the
+   heading one colour; gold is reserved for money and achievement. */
+html body :where(h1,h2,h3) .gold,
+html body :where(h1,h2,h3) span.gold{color:inherit!important}
+
+/* ---------- buttons ---------- */
+html body :is(.btn,button.btn,a.btn,.primary-btn,.submit,.btn-primary,.btn-outline,.btn-secondary,.btn-ghost){
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-family:var(--wft-font);
+  font-stretch:100%;
+  font-weight:700;
+  font-size:14px;
+  letter-spacing:0;
+  line-height:1.2;
+  min-height:44px;
+  padding:11px 20px;
+  border-radius:var(--wft-radius-sm);
+  border:1px solid transparent;
+  text-transform:none;
+  text-decoration:none;
+  transition:background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease;
+  transform:none;
+}
+html body :is(.btn,.primary-btn,.submit,.btn-primary):not(.btn-outline):not(.btn-secondary):not(.btn-ghost){
+  background:var(--wft-action)!important;
+  background-image:none!important;
+  border-color:var(--wft-action)!important;
+  color:#fff!important;
+  box-shadow:none!important;
+}
+html body :is(.btn,.primary-btn,.submit,.btn-primary):not(.btn-outline):not(.btn-secondary):not(.btn-ghost) *{color:#fff!important}
+html body :is(.btn,.primary-btn,.submit,.btn-primary):not(.btn-outline):not(.btn-secondary):not(.btn-ghost):hover{
+  background:var(--wft-action-hover)!important;border-color:var(--wft-action-hover)!important;filter:none!important;transform:none!important;
+}
+html body :is(.btn-outline,.btn-secondary,.btn-ghost){
+  background:var(--wft-card)!important;
+  background-image:none!important;
+  color:var(--wft-ink)!important;
+  border-color:var(--wft-line-strong)!important;
+  box-shadow:none!important;
+}
+html body :is(.btn-outline,.btn-secondary,.btn-ghost) *{color:inherit!important}
+html body :is(.btn-outline,.btn-secondary,.btn-ghost):hover{
+  background:var(--wft-action-soft)!important;border-color:var(--wft-action)!important;color:var(--wft-action)!important;transform:none!important;
+}
+html body :is(.btn,button):active{transform:translateY(1px)}
+html body :is(.btn,button):disabled,
+html body :is(.btn,button)[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+
+/* on navy: primary turns gold, outline turns transparent */
+html body :is(header,.hero,.on-navy,.final-cta,.auth-page,footer) :where(.btn,.btn-primary,.submit):not(.btn-outline):not(.btn-secondary):not(.btn-ghost){
+  background:var(--wft-gold)!important;border-color:var(--wft-gold)!important;color:var(--wft-navy)!important;
+}
+html body :is(header,.hero,.on-navy,.final-cta,.auth-page,footer) :where(.btn,.btn-primary,.submit):not(.btn-outline):not(.btn-secondary):not(.btn-ghost) *{color:var(--wft-navy)!important}
+html body :is(header,.hero,.on-navy,.final-cta,.auth-page,footer) :where(.btn,.btn-primary,.submit):not(.btn-outline):not(.btn-secondary):not(.btn-ghost):hover{
+  background:#f2c75f!important;border-color:#f2c75f!important;
+}
+html body :is(header,.hero,.on-navy,.final-cta,footer) :where(.btn-outline,.btn-secondary,.btn-ghost){
+  background:transparent!important;color:var(--wft-on-navy)!important;border-color:var(--wft-navy-line)!important;
+}
+html body :is(header,.hero,.on-navy,.final-cta,footer) :where(.btn-outline,.btn-secondary,.btn-ghost):hover{
+  background:rgba(255,255,255,.07)!important;border-color:var(--wft-on-navy-muted)!important;color:#fff!important;
+}
+
+/* ---------- surfaces ---------- */
+html body :is(.card,.panel,.stat-card,.info-card,.account-card,.client-account-card,.challenge-card,.rule-card,.step-card,.faq-item,.platform-item,.wallet-card,.payment-box,.reward-credit-box,.reward-task-card,.modal-content,.confirm-box,.route-card){
+  background:var(--wft-card)!important;
+  background-image:none!important;
+  color:var(--wft-ink)!important;
+  border:1px solid var(--wft-line)!important;
+  border-radius:var(--wft-radius)!important;
+  box-shadow:var(--wft-shadow)!important;
+}
+html body :is(.card,.panel,.stat-card,.info-card,.account-card,.client-account-card,.challenge-card,.rule-card,.step-card,.faq-item,.platform-item,.wallet-card,.payment-box,.reward-credit-box,.reward-task-card):is(:hover,:focus-within){transform:none}
+html body :is(.card,.panel,.info-card,.account-card,.challenge-card,.rule-card,.step-card,.platform-item) :where(h1,h2,h3,h4,strong){color:var(--wft-ink)}
+html body :is(.card,.panel,.info-card,.account-card,.challenge-card,.rule-card,.step-card,.platform-item) :where(p,li,small,.muted){color:var(--wft-muted)}
+html body :is(.muted,.small,small){color:var(--wft-muted)}
+
+/* ---------- forms ---------- */
+html body :is(label){color:var(--wft-ink);font-weight:600;font-size:14px}
+html body :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea){
+  font-family:var(--wft-font);
+  font-size:15px;
+  background:var(--wft-card)!important;
+  background-image:none;
+  color:var(--wft-ink)!important;
+  border:1px solid var(--wft-line-strong)!important;
+  border-radius:var(--wft-radius-sm)!important;
+  min-height:46px;
+  padding:10px 14px;
+  box-shadow:none;
+  transition:border-color .15s ease,box-shadow .15s ease;
+}
+html body :is(textarea){min-height:96px}
+html body :is(input,select,textarea)::placeholder{color:#8493a9}
+html body :is(input:not([type=checkbox]):not([type=radio]),select,textarea):focus{
+  border-color:var(--wft-action)!important;
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--wft-action) 18%,transparent)!important;
+  outline:none;
+}
+html body :is(input[type=checkbox],input[type=radio],input[type=range]){accent-color:var(--wft-action)}
+
+/* ---------- tables ---------- */
+html body :is(table){border-collapse:separate;border-spacing:0;width:100%}
+html body :is(th){
+  background:var(--wft-paper)!important;
+  color:var(--wft-muted)!important;
+  font-size:13px;font-weight:600;
+  letter-spacing:0;text-transform:none;text-align:left;
+  padding:12px 14px;
+  border-bottom:1px solid var(--wft-line)!important;
+}
+html body :is(td){
+  color:var(--wft-body);
+  padding:13px 14px;
+  border-bottom:1px solid var(--wft-line)!important;
+}
+html body :is(tbody tr:last-child td){border-bottom:0!important}
+html body :is(tbody tr):hover td{background:color-mix(in srgb,var(--wft-action) 4%,transparent)}
+html body :is(.table-wrap,.tablewrap,.table-container){
+  background:var(--wft-card)!important;border:1px solid var(--wft-line)!important;border-radius:var(--wft-radius)!important;overflow-x:auto;
+}
+
+/* ---------- status badges ---------- */
+html body :is(.badge,.status,.pill,.tag){
+  display:inline-flex;align-items:center;gap:6px;
+  padding:3px 10px;border-radius:999px;
+  font-size:12px;font-weight:700;letter-spacing:0;text-transform:none;
+  background:var(--wft-paper)!important;color:var(--wft-body)!important;border:1px solid var(--wft-line)!important;
+}
+html body :is(.badge,.status,.pill,.tag):where(.active,.paid,.approved,.passed,.funded,.success,.complete,.completed,.verified){
+  background:var(--wft-profit-soft)!important;color:#0a7a54!important;border-color:#bfe8d6!important;
+}
+html body :is(.badge,.status,.pill,.tag):where(.pending,.review,.processing,.warning,.in-review){
+  background:var(--wft-warn-soft)!important;color:#8a5a0a!important;border-color:#f1d9a0!important;
+}
+html body :is(.badge,.status,.pill,.tag):where(.failed,.rejected,.breached,.error,.danger,.cancelled,.canceled,.expired){
+  background:var(--wft-loss-soft)!important;color:#b02a2a!important;border-color:#f3c2c2!important;
+}
+html body :is(.positive,.profit,.gain){color:var(--wft-profit)!important}
+html body :is(.negative,.loss){color:var(--wft-loss)!important}
+
+/* ---------- message / notice boxes ---------- */
+html body :is(.message,.notice,.warning-box,.alert){border-radius:var(--wft-radius-sm);overflow-wrap:anywhere}
+html body :is(.message.error){color:#b02a2a!important}
+html body :is(.message.success){color:#0a7a54!important}
+html body :is(.warning-box){
+  background:var(--wft-warn-soft)!important;color:#6f4a07!important;border:1px solid #f1d9a0!important;
+}
+html body :is(.warning-box) *{color:inherit!important}
+
+/* ---------- navy chrome: header, sidebar, footer ---------- */
+html body :is(header:not(.brand):not(.topbar):not(.card header)){
+  background:var(--wft-navy)!important;
+  color:var(--wft-on-navy)!important;
+  border-bottom:1px solid var(--wft-navy-line)!important;
+  box-shadow:none!important;
+  backdrop-filter:none;
+}
+html body :is(header .logo,header .brand-name){
+  font-family:var(--wft-font);font-stretch:112%;font-weight:800;letter-spacing:.01em;color:#fff!important;
+}
+html body :is(header .logo span,header .brand-name span){color:var(--wft-gold)!important}
+html body :is(header .nav-links a){color:var(--wft-on-navy)!important;font-weight:600}
+html body :is(header .nav-links a:hover){color:var(--wft-gold)!important}
+html body :is(.menu-toggle){
+  background:transparent!important;color:#fff!important;border:1px solid var(--wft-navy-line)!important;border-radius:var(--wft-radius-sm)!important;
+}
+html body :is(footer){
+  background:var(--wft-navy)!important;color:var(--wft-on-navy-muted)!important;border-top:0!important;
+}
+html body :is(footer .logo){color:#fff!important}
+html body :is(footer .logo span){color:var(--wft-gold)!important}
+html body :is(footer h4){color:#fff!important}
+html body :is(footer a,footer .footer-col a,footer .footer-brand p,footer .footer-bottom){color:var(--wft-on-navy-muted)!important}
+html body :is(footer a:hover){color:var(--wft-gold)!important}
+html body :is(footer .footer-bottom){border-top:1px solid var(--wft-navy-line)!important}
+
+/* app sidebar (dashboard, admin) */
+html body :is(.sidebar){
+  background:var(--wft-navy)!important;
+  color:var(--wft-on-navy)!important;
+  border-right:1px solid var(--wft-navy-line)!important;
+  box-shadow:none!important;
+}
+html body :is(.sidebar .brand,.sidebar .logo){
+  font-family:var(--wft-font);font-stretch:112%;font-weight:800;color:#fff!important;
+}
+html body :is(.sidebar .brand small){color:var(--wft-on-navy-muted)!important;letter-spacing:.02em;text-transform:none;font-weight:500}
+html body :is(.sidebar .nav-label){color:var(--wft-on-navy-muted)!important;letter-spacing:0;text-transform:none;font-size:12px;font-weight:600}
+html body :is(.sidebar .nav-btn,.sidebar .nav-link,.sidebar a){
+  background:transparent!important;color:var(--wft-on-navy)!important;border:1px solid transparent!important;border-radius:var(--wft-radius-sm);font-weight:600;
+}
+html body :is(.sidebar .nav-btn *,.sidebar .nav-link *){color:inherit!important}
+html body :is(.sidebar .nav-btn:hover,.sidebar .nav-link:hover){background:rgba(255,255,255,.07)!important;color:#fff!important}
+html body :is(.sidebar .nav-btn.active,.sidebar .nav-link.active){
+  background:var(--wft-navy-3)!important;color:#fff!important;border-color:var(--wft-navy-line)!important;
+  box-shadow:inset 3px 0 0 var(--wft-gold)!important;
+}
+html body :is(.sidebar .nav-btn.logout){color:#ffb4b4!important}
+
+/* app top bar and workspace */
+html body :is(.topbar){
+  background:var(--wft-card)!important;color:var(--wft-ink)!important;border-bottom:1px solid var(--wft-line)!important;box-shadow:none!important;backdrop-filter:none;
+}
+html body :is(.main,.content){background:var(--wft-paper)!important;color:var(--wft-ink)!important}
+html body :is(.avatar){background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cfdcff!important}
+
+
+/* simple pages (challenges, wallet, giveaway, ...) use <header><nav><a> */
+html body header:not(.topbar) nav a{color:var(--wft-on-navy)!important;font-weight:600;border-radius:8px}
+html body header:not(.topbar) nav a:hover{color:#fff!important;background:rgba(255,255,255,.08)!important}
+html body header:not(.topbar) .logo{color:#fff!important}
+html body header:not(.topbar) .brand{color:#fff!important;font-stretch:112%;font-weight:800;letter-spacing:.01em}
+html body header:not(.topbar) .brand span{color:var(--wft-gold)!important}
+html body :is(#terminalGateLink,#terminalAccessGate .btn,#terminalAccessGate a.btn){color:#fff!important}
+html body :is(.brand small,.brand-caption){text-transform:none;letter-spacing:0}
+
+/* page hero bands share the navy of the homepage hero */
+html body :is(.challenge-hero){
+  background:var(--wft-navy)!important;background-image:none!important;
+  border:1px solid var(--wft-navy-line)!important;box-shadow:none!important;color:var(--wft-on-navy)!important;
+}
+html body :is(.challenge-hero)::before{display:none!important}
+html body :is(.challenge-hero h1){color:#fff!important}
+html body :is(.challenge-hero h1 span){color:var(--wft-gold)!important}
+html body :is(.challenge-hero .sub){color:var(--wft-on-navy-muted)!important}
+html body :is(.hero-kicker){color:var(--wft-on-navy-muted)!important;letter-spacing:0!important;text-transform:none!important;font-size:13px!important;font-weight:600!important}
+html body :is(.hero-tags span){background:rgba(255,255,255,.06)!important;border:1px solid var(--wft-navy-line)!important;color:var(--wft-on-navy)!important;font-size:13px!important;letter-spacing:0!important;text-transform:none!important}
+html body :is(.promo strong,.promo h3,.promo h2){text-transform:none;letter-spacing:0}
+
+
+/* dashboard-style pages: the workspace fills what the sidebar leaves */
+html body main.main{width:auto;max-width:none}
+
+
+/* search field inside the app top bar: the wrapper draws the border, not the input */
+html body .topbar-search input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]){border:0!important;min-height:0;padding:0;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+html body .topbar-search input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):focus{box-shadow:none!important}
+html body :is(.topbar-search):focus-within{border-color:var(--wft-action)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--wft-action) 18%,transparent)}
+
+/* welcome row: a real card with its own padding */
+html body .welcome.dashboard-welcome{
+  background:var(--wft-card)!important;background-image:none!important;
+  border:1px solid var(--wft-line)!important;border-radius:var(--wft-radius)!important;
+  box-shadow:var(--wft-shadow)!important;padding:22px 24px!important;
+}
+
+/* ---------- headings inside app pages ---------- */
+html body :is(.page-heading h1,.welcome h1,.dashboard-welcome h1){font-size:clamp(24px,3vw,30px);color:var(--wft-ink)!important}
+html body :is(.page-heading p,.welcome p,.dashboard-welcome p){color:var(--wft-muted)!important}
+html body :is(.stat-card>span,.stat-card small,.detail-label){color:var(--wft-muted)!important;font-size:13px;font-weight:600;text-transform:none;letter-spacing:0}
+html body :is(.stat-card h2,.stat-card strong){color:var(--wft-ink)!important;font-stretch:108%;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* ---------- auth pages (login, register, forgot, reset) ---------- */
+html body.auth-page,
+html:has(.auth-shell) body{
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%,rgba(40,67,111,.75),transparent 70%),
+    var(--wft-navy)!important;
+  color:var(--wft-on-navy)!important;
+}
+html:has(.auth-shell){background:var(--wft-navy)!important}
+html body :is(.auth-shell .brand){background:transparent!important}
+html body :is(.auth-shell .brand-name){color:#fff!important;font-stretch:112%;font-weight:800;font-size:24px!important;letter-spacing:.01em}
+html body :is(.auth-shell .brand-name span){color:var(--wft-gold)!important}
+html body :is(.auth-shell .brand-caption){color:var(--wft-on-navy-muted)!important;letter-spacing:0!important;text-transform:none!important;font-size:14px}
+html body :is(.auth-shell .brand-line){background:var(--wft-gold)!important;height:3px;width:44px;margin:14px auto 0;border-radius:2px}
+html body :is(.auth-shell .card){
+  background:var(--wft-card)!important;color:var(--wft-ink)!important;border:0!important;border-radius:18px!important;
+  box-shadow:0 24px 60px rgba(2,8,20,.45)!important;
+}
+html body :is(.auth-shell .card h1,.auth-shell .card .subtitle,.auth-shell .card p){text-align:left}
+html body :is(.auth-shell .card h1){color:var(--wft-ink)!important;font-size:clamp(26px,6vw,32px)}
+html body :is(.auth-shell .eyebrow){display:none}
+html body :is(.auth-shell #continueReset){background:var(--wft-gold)!important;color:var(--wft-navy)!important;border-radius:var(--wft-radius-sm)!important}
+html body :is(.auth-shell .subtitle){color:var(--wft-muted)!important}
+html body :is(.auth-shell .card a){color:var(--wft-action)!important}
+html body :is(.auth-shell .card .switch){color:var(--wft-muted)!important}
+html body :is(.auth-shell .form-row a,.auth-shell .forgot-password-link){
+  background:transparent!important;border:0!important;padding:4px 0!important;color:var(--wft-action)!important;font-weight:700!important;
+}
+html body :is(.auth-shell .toggle-password){
+  background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cfdcff!important;border-radius:8px!important;font-weight:700!important;
+}
+html body :is(.auth-shell>.back,.auth-shell>a.back){color:var(--wft-on-navy)!important}
+html body :is(.auth-shell>.footer,.auth-shell>footer.footer){background:transparent!important;color:var(--wft-on-navy-muted)!important}
+
+/* password show/hide control sits inside the field */
+html body :is(.input-wrap){position:relative;display:block}
+html body :is(.input-wrap input){padding-right:84px}
+html body :is(.input-wrap .toggle-password){
+  position:absolute;right:7px;top:50%;transform:translateY(-50%);
+  min-height:34px;padding:0 12px!important;font-size:13px!important;line-height:1;
+}
+html body :is(.auth-shell>.back,.auth-shell>a.back){display:block;margin:22px 0 6px;text-align:center;text-decoration:none}
+html body :is(.auth-shell>.footer,.auth-shell>footer.footer){text-align:center;font-size:13px}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html body *,html body *::before,html body *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}

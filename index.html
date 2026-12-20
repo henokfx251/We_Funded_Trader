@@ -4,310 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="WE FUNDED TRADER — Choose your challenge, prove your trading skills and unlock your funded trading journey.">
-<meta name="theme-color" content="#155eef">
+<meta name="theme-color" content="#0a1a33">
 <title>WE FUNDED TRADER | Trade. Prove. Get Funded.</title>
-
-<meta name="theme-color" content="#155eef">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{
- --navy:#0b1428;--navy-2:#111f3b;--navy-3:#17294b;
- --blue:#2563eb;--blue-light:#60a5fa;--gold:#e8b84b;
- --ink:#101828;--text:#344054;--muted:#667085;
- --page:#f5f7fb;--white:#fff;--line:#e5eaf2;
- --green:#15966a;--radius:18px;
- --shadow:0 14px 38px rgba(16,24,40,.08);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px;background:#f5f7fb}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f5f7fb;color:#344054;line-height:1.65;overflow-x:hidden;min-width:320px}
-a{color:inherit;text-decoration:none}button{font:inherit}
-.container{width:min(1160px,92%);margin-inline:auto}
-.section{padding:clamp(58px,7vw,86px) 0}
-.section-heading{max-width:740px;text-align:center;margin:0 auto 38px}
-.eyebrow,.section-heading .eyebrow,.type-label,.step-number{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:1.8px;text-transform:uppercase}
-.section-heading h2{font-size:clamp(28px,4vw,42px);line-height:1.18;letter-spacing:-1.1px;margin:11px 0;color:var(--ink);font-weight:900}
-.section-heading p{font-size:14px;color:var(--muted);line-height:1.8}
-.gold{color:var(--gold)}
-.muted{color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 21px;border:1px solid transparent;border-radius:11px;font-size:13px;font-weight:800;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary,.btn-primary:hover{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 20px rgba(37,99,235,.2)}
-.btn-primary:hover{background:#1d4ed8}
-.btn-outline,.btn-outline:hover{background:#fff;color:var(--navy);border-color:#d5ddea}
-.btn-outline:hover{color:var(--blue);border-color:#9bb9f5;background:#f8faff}
-.btn-block{width:100%}
-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 4px 20px rgba(16,24,40,.045);backdrop-filter:blur(14px)}
-.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{font-size:21px;font-weight:950;letter-spacing:.5px;color:var(--navy);white-space:nowrap}
-.logo span{color:var(--blue)}
-.nav-links{display:flex;align-items:center;gap:clamp(10px,1.35vw,20px);color:var(--text);font-size:12px;font-weight:750}
-.nav-links a{padding:8px 1px;transition:color .2s}
-.nav-links a:hover{color:var(--blue)}
-.nav-actions{display:flex;align-items:center;gap:9px}
-.nav-actions .btn{min-width:88px;min-height:40px;padding:8px 14px;font-size:12px}
-.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);font-size:21px;cursor:pointer}
-.hero{position:relative;display:block;isolation:isolate;overflow:hidden;width:100%;min-height:420px;padding:clamp(76px,10vw,126px) 0 86px;background:linear-gradient(135deg,#155eef 0%,#2563eb 55%,#104fc7 100%);color:#fff!important}
-.hero:before,.hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.09);border-radius:50%;pointer-events:none}
-.hero:before{width:440px;height:440px;left:-240px;top:-245px;box-shadow:0 0 0 45px rgba(255,255,255,.018),0 0 0 90px rgba(255,255,255,.012)}
-.hero:after{width:520px;height:520px;right:-300px;bottom:-360px;box-shadow:0 0 0 48px rgba(255,255,255,.018),0 0 0 96px rgba(255,255,255,.012)}
-.hero-content{position:relative;display:block;width:100%;max-width:900px;margin:0 auto;text-align:center;background:transparent!important;color:#fff!important}
-.hero-tag{display:inline-flex;align-items:center;gap:9px;margin:0 auto 25px;padding:9px 15px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.12)!important;color:#fff!important;font-size:10px;font-weight:850;letter-spacing:1.5px}
-.hero-tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(232,184,75,.15)}
-.hero h1{display:block;font-size:clamp(43px,7.2vw,78px);line-height:1.04;letter-spacing:-3px;font-weight:950;color:#fff!important;background:transparent!important;text-wrap:balance}
-.hero h1 span{display:block;margin-top:8px;color:#ffe08a!important;background:transparent!important}
-.hero-description{display:block;max-width:660px;margin:24px auto 30px;color:#eff6ff!important;background:transparent!important;font-size:clamp(14px,1.6vw,17px);line-height:1.85;text-wrap:pretty}
-.hero-buttons{display:flex;justify-content:center;gap:11px;flex-wrap:wrap}
-.hero-buttons .btn{min-height:50px;padding:13px 21px}
-.hero .btn-outline{background:rgba(255,255,255,.10)!important;color:#fff!important;border-color:rgba(255,255,255,.45)}
-.hero .btn-outline:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
-.hero .btn-primary{background:#fff!important;border-color:#fff;color:#155eef!important;box-shadow:0 8px 22px rgba(15,23,42,.12)}
-.hero .btn-primary:hover{background:#eff6ff!important;color:#104fc7!important}
-.hero-trust{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:34px;color:#e2e8f0}
-.hero-trust span{padding:9px 13px;border:1px solid rgba(255,255,255,.15);border-radius:999px;background:rgba(255,255,255,.055);font-size:10px;font-weight:750}
-.hero-trust span:before{content:"✓";color:var(--gold);font-weight:900;margin-right:7px}
-.promo-wrap{position:relative;margin-top:26px}
-.promo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:clamp(22px,3.5vw,34px);border:1px solid #e4d4a9;border-radius:var(--radius);background:linear-gradient(115deg,#fff 0%,#fffaf0 100%);box-shadow:var(--shadow);color:var(--ink)}
-.promo-label{color:#946b16;font-size:10px;font-weight:900;letter-spacing:1.8px}
-.promo h2{font-size:clamp(23px,3vw,32px);margin:5px 0;color:var(--ink);letter-spacing:-.7px}
-.promo p{max-width:660px;font-size:13px;line-height:1.75;color:var(--muted)}
-.promo-code{display:inline-block;margin-top:10px;padding:6px 12px;border:1px dashed #c5a34c;border-radius:7px;color:#805c0c;font-size:12px;font-weight:900;letter-spacing:1.5px}
-.promo-side{text-align:center}.promo-side strong{display:block;color:#a77b19;font-size:clamp(34px,4vw,46px);line-height:1}.promo-side small{color:var(--muted);font-size:10px}
-.card{background:#fff;color:var(--text);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 6px 20px rgba(16,24,40,.035);transition:transform .2s,border-color .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);border-color:#c6d5ef;box-shadow:var(--shadow)}
-.card h3{font-size:17px;margin-bottom:8px;color:var(--ink)}.card p{font-size:13px;color:var(--muted)}
-.challenge-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.challenge-card{position:relative;overflow:hidden}
-.challenge-card.featured{background:linear-gradient(145deg,#fff,#f5f8ff);border-color:#b8cdf5}
-.challenge-card .type-label{display:inline-block;margin-bottom:12px;font-size:10px;letter-spacing:1.2px}
-.challenge-card .type-icon{float:right;font-size:26px}
-.challenge-card h3{font-size:19px}
-.challenge-card ul{list-style:none;margin:16px 0}
-.challenge-card li{padding:8px 0;border-bottom:1px solid #edf0f5;color:var(--text);font-size:13px}
-.challenge-card li:before{content:"✓";color:var(--green);font-weight:900;margin-right:9px}
-.account-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.account-card{text-align:center}
-.account-card .account-size{font-size:27px;font-weight:900;color:var(--navy);margin:5px 0}
-.account-card .account-price{font-size:31px;font-weight:900;color:var(--blue);margin:8px 0 14px}
-.account-card .small-note{font-size:11px;color:var(--muted);margin-bottom:14px}
-.account-card.featured{background:#f4f7ff;border-color:#b8cdf5}
-.reward-section{background:#edf2fa}
-.reward-box{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:clamp(24px,5vw,42px);border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
-.reward-box h2{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:10px 0 14px;color:var(--navy)}
-.reward-box p{color:var(--muted);font-size:13px}
-.reward-points{list-style:none;margin:17px 0}
-.reward-points li{padding:7px 0;color:var(--text);font-size:12px}
-.reward-points li:before{content:"✓";color:var(--green);font-weight:900;margin-right:9px}
-.reward-highlight{text-align:center;border:1px solid #dce5f3;border-radius:16px;padding:27px 18px;background:linear-gradient(145deg,#f8faff,#fff)}
-.reward-highlight strong{display:block;color:var(--blue);font-size:50px;line-height:1.1}
-.reward-highlight span{color:var(--muted);font-size:11px}
-.reward-highlight .reward-limit{margin-top:17px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:800}
-.rules-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.rule-card .rule-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#edf3ff;color:var(--blue);font-size:19px;margin-bottom:13px}
-.rule-card h3,.step-card h3{font-size:15px;margin-bottom:7px}
-.rule-card p,.step-card p{font-size:12px;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
-.step-number{font-size:28px;margin-bottom:9px}
-.platform-box{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:15px}
-.platform-item{min-width:190px;max-width:100%;padding:21px 25px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px}
-.platform-item strong{display:block;font-size:18px;color:var(--navy)}.platform-item span{display:block;color:var(--muted);font-size:11px}
-.final-cta{text-align:center;padding:clamp(38px,6vw,58px) 24px;border:1px solid #155eef;border-radius:22px;background:linear-gradient(135deg,#155eef,#2563eb);box-shadow:var(--shadow);color:#fff}
-.final-cta h2{font-size:clamp(27px,4vw,38px);margin:10px 0;color:#fff}
-.final-cta p{color:#cbd5e1;margin-bottom:22px;font-size:14px}
-.final-cta .eyebrow{color:var(--gold)}
-.faq-list{display:grid;grid-template-columns:1fr;gap:11px;max-width:900px;margin:0 auto}
-.faq-item{padding:0;overflow:hidden}
-.faq-item summary{list-style:none;cursor:pointer;padding:17px 48px 17px 20px;font-weight:800;color:var(--ink);position:relative;font-size:14px}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary:after{content:"+";position:absolute;right:20px;top:10px;color:var(--blue);font-size:23px}
-.faq-item[open] summary:after{content:"−"}
-.faq-item p{padding:0 20px 18px;color:var(--muted);font-size:13px;line-height:1.75}
-footer{padding:42px 0 22px;border-top:1px solid var(--line);background:#fff;color:var(--text)}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px;padding-bottom:27px}
-.footer-brand p{color:var(--muted);font-size:12px;max-width:340px;margin-top:12px}
-.footer-col h4{font-size:13px;margin-bottom:12px;color:var(--ink)}
-.footer-col a{display:block;color:var(--muted);font-size:12px;margin:8px 0}.footer-col a:hover{color:var(--blue)}
-.footer-bottom{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:10px}
-:where(a,button,summary):focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:3px}
-@media(max-width:1000px){.nav-links{gap:9px}.nav-links a{font-size:10px}.navbar{gap:10px}.nav-actions .btn{min-width:75px;padding-inline:10px}}
-@media(max-width:800px){.nav-links{gap:7px}.nav-links a{font-size:9px}.account-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){
- .navbar{min-height:66px}.menu-toggle{display:block}
- .nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:12px 4%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(16,24,40,.08);flex-direction:column;align-items:stretch;gap:0}
- .nav-links.open{display:flex}.nav-links a{padding:11px 5px;border-bottom:1px solid #edf0f5;font-size:13px}
- .nav-actions{gap:6px}.nav-actions .btn{min-width:70px;min-height:38px;padding:8px 10px;font-size:11px}.logo{font-size:18px}
- .hero{min-height:0;padding:64px 0 56px}.hero-tag{margin-bottom:20px;padding:8px 12px;font-size:9px;letter-spacing:1px}.hero h1{font-size:clamp(38px,10vw,56px);letter-spacing:-1.5px}.hero-description{font-size:14px;line-height:1.75;margin:19px auto 25px}.hero-buttons{gap:9px}.hero-buttons .btn{min-height:47px}.hero-trust{margin-top:26px;justify-content:center}.hero-trust span{font-size:9px;padding:8px 10px}
- .promo{grid-template-columns:1fr;text-align:center;padding:22px 17px}.promo-side strong{font-size:40px}
- .reward-box{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:480px){.section{padding:54px 0}.challenge-types,.account-grid,.rules-grid,.steps{grid-template-columns:1fr}.hero-buttons .btn{width:100%}.hero-trust{gap:7px}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column}.card{padding:21px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-</style>
-<style id="wft-homepage-final-fix">
-/* Homepage-specific guard: keep the blue hero blue and its text white. */
-html,body{background:#f5f7fb!important;color:#344054!important}
-body{overflow-x:hidden!important;min-width:320px}
-header{background:rgba(255,255,255,.97)!important;color:#101828!important}
-header .navbar,header .container{background:transparent!important}
-.hero{display:block!important;position:relative!important;min-height:420px!important;width:100%!important;padding:clamp(68px,9vw,118px) 0 76px!important;background:linear-gradient(135deg,#155eef 0%,#2563eb 55%,#104fc7 100%)!important;color:#fff!important;overflow:hidden!important}
-.hero .container,.hero-content{background:transparent!important;color:#fff!important}
-.hero *{color:#fff!important}
-.hero h1,.hero h1 span{color:#fff!important;background:transparent!important}
-.hero h1 span{color:#ffe08a!important}
-.hero .hero-tag,.hero .hero-description,.hero .hero-trust span{color:#fff!important}
-.hero .btn-primary{background:#fff!important;color:#155eef!important;border-color:#fff!important}
-.hero .btn-primary *{color:#155eef!important}
-.hero .btn-outline{background:rgba(255,255,255,.12)!important;color:#fff!important;border-color:rgba(255,255,255,.55)!important}
-.hero .btn-outline *{color:#fff!important}
-.challenge-types,.account-grid,.rules-grid,.steps,.promo-wrap,.promo,.reward-box,.faq-list,.footer-grid{min-width:0}
-.card,.challenge-card,.account-card,.rule-card,.step-card,.faq-item,.promo,.reward-box,.platform-item{background:#fff!important;color:#111827!important}
-.card :is(h1,h2,h3,h4,p,span,li,strong,small),.challenge-card :is(h1,h2,h3,h4,p,span,li,strong,small),.account-card :is(h1,h2,h3,h4,p,span,li,strong,small){color:inherit}
-.btn-primary{background:#155eef!important;color:#fff!important;border-color:#155eef!important}
-.btn-primary *{color:#fff!important}
-.btn-outline{background:#fff!important;color:#111827!important;border-color:#cbd5e1!important}
-.btn-outline *{color:#111827!important}
-@media(max-width:700px){
- .hero{min-height:0!important;padding:56px 0 48px!important}
- .hero h1{font-size:clamp(36px,10vw,54px)!important;letter-spacing:-1.3px!important}
- .hero-description{font-size:14px!important}
- .hero-buttons{width:100%;padding:0 4px}
- .hero-buttons .btn{width:100%;max-width:360px}
- .promo-wrap{margin-top:16px!important}
-}
-</style>
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="wft-global.css?v=46">
-
-<style id="wft-premium-home-v2">
-/* WFT PREMIUM HOMEPAGE — visual-only layer; existing links, content and scripts remain intact. */
-:root{--wft-bg:#07111f;--wft-panel:#0d1b2e;--wft-panel2:#12243b;--wft-line:#24364e;--wft-blue:#2875ff;--wft-gold:#e8b84b;--wft-white:#f4f7fb;--wft-muted:#a9b8cc}
-html{background:var(--wft-bg)!important;scroll-padding-top:90px}
-body{background:var(--wft-bg)!important;color:var(--wft-white)!important;font-family:Inter,Arial,sans-serif!important}
-header{background:rgba(7,17,31,.94)!important;border-bottom:1px solid var(--wft-line)!important;box-shadow:0 10px 35px rgba(0,0,0,.24)!important}
-.navbar{min-height:78px}
-.logo{color:#fff!important;font-size:23px!important;font-weight:950;letter-spacing:1px}
-.logo span{color:var(--wft-gold)!important}
-.nav-links{color:#d6e0ed!important}
-.nav-links a{font-size:11px!important;letter-spacing:.15px}
-.nav-links a:hover{color:var(--wft-gold)!important}
-.nav-actions .btn{border-radius:9px!important}
-.btn{border-radius:10px!important;letter-spacing:.1px}
-.btn-primary,.btn-primary:hover{background:linear-gradient(135deg,#2875ff,#155eef)!important;border-color:#3982ff!important;color:#fff!important;box-shadow:0 9px 26px rgba(37,99,235,.28)!important}
-.btn-outline,.btn-outline:hover{background:#101f34!important;border-color:#344b68!important;color:#eaf1fb!important}
-.menu-toggle{background:#10213a!important;color:#fff!important;border-color:#30445f!important}
-.hero{min-height:570px!important;padding:clamp(82px,10vw,126px) 0 94px!important;background:radial-gradient(ellipse at 50% 5%,rgba(40,117,255,.22),transparent 48%),linear-gradient(145deg,#07111f 0%,#0b1b31 55%,#07111f 100%)!important;color:#fff!important;border-bottom:1px solid #1b3150}
-.hero:before{width:560px;height:560px;left:-280px;top:-320px;border-color:rgba(232,184,75,.15)!important;box-shadow:0 0 0 55px rgba(40,117,255,.035),0 0 0 110px rgba(40,117,255,.025)!important}
-.hero:after{width:620px;height:620px;right:-340px;bottom:-420px;border-color:rgba(40,117,255,.18)!important;box-shadow:0 0 0 55px rgba(232,184,75,.025),0 0 0 110px rgba(40,117,255,.025)!important}
-.hero-content{max-width:960px!important}
-.hero-tag{border-color:rgba(232,184,75,.38)!important;background:rgba(232,184,75,.08)!important;color:#f4d58b!important;letter-spacing:2px!important}
-.hero-tag:before{background:var(--wft-gold)!important}
-.hero h1{font-size:clamp(45px,7.5vw,82px)!important;letter-spacing:-2.8px!important;line-height:1.02!important}
-.hero h1 span{color:var(--wft-gold)!important}
-.hero-description{max-width:690px!important;color:#c6d3e4!important;font-size:clamp(14px,1.6vw,17px)!important}
-.hero-buttons{gap:12px!important}
-.hero-buttons .btn{min-height:52px!important;padding:14px 23px!important}
-.hero .btn-primary{background:linear-gradient(135deg,#f2cf78,#d9a93e)!important;border-color:#f2cf78!important;color:#101827!important;box-shadow:0 10px 28px rgba(232,184,75,.18)!important}
-.hero .btn-primary:hover{background:#ffe09a!important;color:#101827!important}
-.hero .btn-outline{background:rgba(255,255,255,.035)!important;border-color:#435a77!important;color:#edf3fb!important}
-.hero-trust{margin-top:38px!important;gap:9px!important}
-.hero-trust span{background:rgba(255,255,255,.035)!important;border-color:#263d59!important;color:#d9e4f2!important;font-size:10px!important}
-.hero-trust span:before{color:var(--wft-gold)!important}
-.promo-wrap{margin-top:28px!important}
-.promo{background:linear-gradient(120deg,#14243a,#0d1a2c)!important;border:1px solid rgba(232,184,75,.42)!important;box-shadow:0 18px 50px rgba(0,0,0,.28)!important;color:#fff!important}
-.promo-label{color:var(--wft-gold)!important}
-.promo h2{color:#fff!important}
-.promo p,.promo-side small{color:#b6c5d8!important}
-.promo-code{border-color:rgba(232,184,75,.55)!important;background:rgba(232,184,75,.08)!important;color:#f4d58b!important}
-.promo-side strong{color:var(--wft-gold)!important}
-.section{background:var(--wft-bg)!important}
-.section:nth-of-type(even){background:#091728!important}
-.section-heading .eyebrow,.eyebrow,.type-label,.step-number{color:var(--wft-gold)!important}
-.section-heading h2{color:#f5f8fc!important}
-.section-heading p{color:var(--wft-muted)!important}
-.gold{color:var(--wft-gold)!important}
-.card,.challenge-card,.account-card,.rule-card,.step-card,.faq-item,.platform-item{background:linear-gradient(145deg,#102139,#0c192b)!important;border:1px solid var(--wft-line)!important;color:#e8eef7!important;box-shadow:0 12px 32px rgba(0,0,0,.16)!important}
-.card:hover{border-color:#45658c!important;box-shadow:0 18px 42px rgba(0,0,0,.27)!important}
-.card h3,.challenge-card h3,.account-size,.account-card h3,.faq-item summary,.platform-item strong{color:#f4f7fb!important}
-.card p,.challenge-card p,.account-card p,.account-card .small-note,.rule-card p,.step-card p,.faq-item p,.platform-item span{color:#aebed2!important}
-.challenge-card.featured,.account-card.featured{background:linear-gradient(145deg,#142c4b,#0d1d33)!important;border-color:rgba(40,117,255,.58)!important}
-.challenge-card li{color:#d4deeb!important;border-color:#26384f!important}
-.challenge-card li:before,.reward-points li:before{color:#55d6a0!important}
-.account-card .account-price{color:#83b5ff!important}
-.reward-section{background:#091728!important}
-.reward-box{background:linear-gradient(145deg,#12243b,#0b192b)!important;border:1px solid #2b405b!important;box-shadow:0 18px 45px rgba(0,0,0,.2)!important}
-.reward-box h2{color:#fff!important}
-.reward-box p,.reward-points li{color:#b5c4d8!important}
-.reward-highlight{background:linear-gradient(145deg,#142b49,#0d1d32)!important;border-color:#3a5272!important}
-.reward-highlight strong{color:var(--wft-gold)!important}
-.reward-highlight span,.reward-highlight .reward-limit{color:#c0cde0!important}
-.rule-card .rule-icon{background:#142d4c!important;color:#80b5ff!important}
-.platform-item{background:#102139!important}
-.final-cta{background:radial-gradient(ellipse at top,rgba(40,117,255,.32),transparent 65%),linear-gradient(135deg,#102849,#09182b)!important;border:1px solid #345b8b!important;box-shadow:0 20px 50px rgba(0,0,0,.28)!important}
-.final-cta h2{color:#fff!important}
-.final-cta p{color:#c2d0e2!important}
-.final-cta .eyebrow{color:var(--wft-gold)!important}
-.faq-item summary{color:#f1f5fb!important}
-.faq-item summary:after{color:var(--wft-gold)!important}
-footer{background:#050d18!important;border-top:1px solid #20324a!important;color:#e6edf7!important}
-.footer-brand p,.footer-col a,.footer-bottom{color:#9eafc5!important}
-.footer-col h4{color:#f4f7fb!important}
-.footer-col a:hover{color:var(--wft-gold)!important}
-@media(max-width:700px){
- .navbar{min-height:68px!important}
- .nav-links{background:#091728!important;border-bottom:1px solid #263a55!important;box-shadow:0 18px 28px rgba(0,0,0,.35)!important}
- .nav-links a{color:#e5edf8!important;border-color:#1d3048!important}
- .nav-actions .btn{min-width:64px!important}
- .hero{padding:68px 0 62px!important;min-height:0!important}
- .hero h1{font-size:clamp(39px,10.2vw,58px)!important;letter-spacing:-1.7px!important}
- .hero-trust{margin-top:27px!important}
- .promo{padding:22px 17px!important}
- .section{padding:58px 0!important}
- .card{padding:20px!important}
-}
-@media(prefers-reduced-motion:reduce){.card,.btn{transition:none!important}}
-
-/* FINAL PREMIUM OVERRIDE: remove legacy white surfaces across the entire homepage. */
-html,body{background:#07111f!important;color:#e8eef7!important}
-header{background:rgba(7,17,31,.97)!important;color:#e8eef7!important}
-header .nav-links{background:#091728!important;color:#e8eef7!important}
-header .nav-links a{color:#d6e0ed!important;border-color:#26384f!important}
-header .nav-actions .btn-outline{background:#101f34!important;color:#eaf1fb!important;border-color:#344b68!important}
-main,.section,.section> .container,.reward-section{background-color:#07111f!important;color:#e8eef7!important}
-.section:nth-of-type(even){background-color:#091728!important}
-.card,.challenge-card,.account-card,.rule-card,.step-card,.faq-item,.promo,.reward-box,.platform-item,.reward-highlight{
- background:linear-gradient(145deg,#102139,#0c192b)!important;
- color:#e8eef7!important;border-color:#293e59!important
-}
-.card :is(h1,h2,h3,h4,p,span,li,strong,small),
-.challenge-card :is(h1,h2,h3,h4,p,span,li,strong,small),
-.account-card :is(h1,h2,h3,h4,p,span,li,strong,small),
-.rule-card :is(h1,h2,h3,h4,p,span,li,strong,small),
-.step-card :is(h1,h2,h3,h4,p,span,li,strong,small),
-.faq-item :is(h1,h2,h3,h4,p,span,li,strong,small),
-.platform-item :is(h1,h2,h3,h4,p,span,li,strong,small){color:inherit!important}
-.card p,.challenge-card p,.account-card p,.rule-card p,.step-card p,.faq-item p,.platform-item span{color:#aebed2!important}
-.btn-outline,.btn-outline:hover{background:#101f34!important;color:#eaf1fb!important;border-color:#344b68!important}
-.btn-outline *{color:#eaf1fb!important}
-.promo h2,.reward-box h2,.final-cta h2{color:#f4f7fb!important}
-.promo p,.reward-box p,.reward-points li{color:#b6c5d8!important}
-footer{background:#050d18!important;color:#e6edf7!important;border-color:#20324a!important}
-footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!important}
-@media(max-width:700px){header .nav-links{background:#091728!important}}
-</style>
-
-
-
-
 <link rel="stylesheet" href="wft-layout-refresh.css?v=1">
+<link rel="stylesheet" href="wft-theme.css?v=1">
+<link rel="stylesheet" href="wft-home.css?v=1">
 </head>
 
 <body>
 
 <header>
   <div class="container">
-    <nav class="navbar">
-      <a class="logo" href="index.html" aria-label="WFT Home">WFT</a>
+    <nav class="navbar" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="WE FUNDED TRADER home">WFT</a>
 
       <button class="menu-toggle" id="menuToggle"
         type="button" aria-label="Open navigation menu"
@@ -317,18 +28,24 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
         <a href="#challenges">Challenges</a>
         <a href="#account-sizes">Account Sizes</a>
         <a href="#rewards">Rewards</a>
-        <a href="wallet.html">Wallet</a>
-        <a href="giveaway.html">100 Trader Giveaway</a>
+        <a href="#payouts">Payouts</a>
         <a href="#rules">Rules</a>
-        <a href="#faq">FAQ</a>
         <a href="#how">How It Works</a>
-        <a href="dashboard.html">Dashboard</a>
-        <a href="virtual-terminal.html">WFT Terminal</a>
+        <a href="#faq">FAQ</a>
+        <div class="nav-more">
+          <button type="button" aria-haspopup="true">More</button>
+          <div class="nav-more-menu">
+            <a href="wallet.html">Wallet</a>
+            <a href="giveaway.html">100 Trader Giveaway</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="virtual-terminal.html">WFT Terminal</a>
+          </div>
+        </div>
       </div>
 
       <div class="nav-actions">
         <a class="btn btn-outline" href="Login.html">Login</a>
-        <a class="btn btn-primary" href="register.html">Sign Up ↗</a>
+        <a class="btn btn-primary" href="register.html">Sign Up</a>
       </div>
     </nav>
   </div>
@@ -338,13 +55,11 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
 
 <!-- HERO -->
 <section class="hero">
-  <div class="container">
+  <div class="container hero-grid">
     <div class="hero-content">
-      <div class="hero-tag">WE FUNDED TRADER · FUNDING PROGRAMS</div>
-
       <h1>
-        Trade With Confidence.
-        <span>Get Funded.</span>
+        Trade with confidence.
+        <span>Get funded.</span>
       </h1>
 
       <p class="hero-description">
@@ -354,21 +69,42 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
       </p>
 
       <div class="hero-buttons">
-        <a class="btn btn-primary" href="challenges.html">
-          Explore Challenges ↗
-        </a>
-        <a class="btn btn-outline" href="register.html">
-          Create Free Account
-        </a>
+        <a class="btn btn-primary" href="challenges.html">Explore Challenges</a>
+        <a class="btn btn-outline" href="register.html">Create Free Account</a>
         <a class="btn btn-outline" href="giveaway.html">Join 100 Trader Giveaway 🎁</a>
       </div>
 
       <div class="hero-trust">
-        <span>2-Step & 1-Step Programs</span>
+        <span>2-Step &amp; 1-Step Programs</span>
         <span>Instant Funding</span>
         <span>WFT TradingView Terminal</span>
       </div>
     </div>
+
+    <aside class="corridor" aria-label="2-Step Standard rules at a glance">
+      <div class="corridor-head">
+        <strong>2-Step Standard</strong>
+        <span>Your equity corridor</span>
+      </div>
+      <div class="corridor-track" role="img" aria-label="Equity corridor from 8 percent below the starting balance (maximum loss) to 10 percent above it (Phase 1 target). Daily loss limit sits at 4 percent below.">
+        <div class="zone zone-loss"></div>
+        <div class="zone zone-gain"></div>
+        <i class="daily"></i>
+        <i class="zero"></i>
+      </div>
+      <div class="corridor-scale" aria-hidden="true">
+        <span class="mark start" style="left:0"><b>−8%</b><small>Max loss</small></span>
+        <span class="mark daily-mark" style="left:22.222%"><b>−4%</b><small>Daily loss</small></span>
+        <span class="mark zero-mark" style="left:44.444%"><b>0%</b><small>Start</small></span>
+        <span class="mark end" style="left:100%"><b>+10%</b><small>Phase 1 target</small></span>
+      </div>
+      <ol class="corridor-steps">
+        <li><small>Phase 1 target</small><b>10%</b></li>
+        <li><small>Phase 2 target</small><b>5%</b></li>
+        <li class="funded"><small>You keep</small><b>85%</b></li>
+      </ol>
+      <p class="corridor-note">Every program needs at least 3 profitable days, each with 0.25% minimum profit. Profit split shown is for 2-Step funded accounts.</p>
+    </aside>
   </div>
 </section>
 
@@ -376,7 +112,7 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
 <div class="container promo-wrap">
   <section class="promo" aria-label="New customer promotion">
     <div>
-      <div class="promo-label">WELCOME TO WE FUNDED TRADER</div>
+      <div class="promo-label">Welcome to WE FUNDED TRADER</div>
       <h2>New Here? Get <span class="gold">50% OFF</span></h2>
       <p>
         NEW50 gives eligible first-time customers 50% off their first order.
@@ -386,10 +122,10 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
       <span class="promo-code">NEW50 · WFT20 · WFT10</span>
     </div>
     <div class="promo-side">
-      <strong>UP TO 50%</strong>
-      <small>NEW50 FIRST ORDER · WFT20 / WFT10 ONGOING</small>
+      <strong>Up to 50%</strong>
+      <small>NEW50 first order · WFT20 / WFT10 ongoing</small>
       <div style="margin-top:15px">
-        <a class="btn btn-primary" href="challenges.html">Claim Your Offer ↗</a>
+        <a class="btn btn-primary" href="challenges.html">Claim your offer</a>
       </div>
     </div>
   </section>
@@ -408,13 +144,13 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
     </div>
 
     <div class="challenge-types">
-      <article class="card challenge-card featured"><span class="type-label">2-STEP · STANDARD</span><span class="type-icon">📊</span><h3>2-Step Standard</h3><p>From $15 · Phase targets 10% + 5% · 8% static max loss · 4% daily loss with rolling 24-hour reset.</p><a class="btn btn-primary btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">1-STEP · PRO</span><span class="type-icon">🛡️</span><h3>1-Step Pro</h3><p>From $15 · 6% target · 6% trailing equity max loss · 3% equity daily loss. Funded consistency: 50%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">INSTANT · PRO</span><span class="type-icon">📈</span><h3>Instant Pro</h3><p>From $20 · Instant access · 5% trailing equity max loss · 2% equity daily loss. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">2-STEP · PRO</span><span class="type-icon">🚀</span><h3>2-Step Pro</h3><p>From $25 · Phase targets 6% + 6% · 6% static max loss · 3% daily loss.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">INSTANT · STANDARD</span><span class="type-icon">⚡</span><h3>Instant Standard</h3><p>From $25 · Instant access · 5% static max loss · no daily loss limit. Closed positions only; no restart. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">1-STEP · STANDARD</span><span class="type-icon">🎯</span><h3>1-Step Standard</h3><p>From $30 · 10% target · 5% static max loss · 3% static daily loss. 3 profitable days at 0.25% minimum. Funded consistency: 50%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
-      <article class="card challenge-card"><span class="type-label">INSTANT · PLUS</span><span class="type-icon">⚡</span><h3>Instant Plus</h3><p>From $30 · Instant access · 3% static max loss · 1% static daily loss. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose Program ↗</a></article>
+      <article class="card challenge-card featured"><span class="type-label">2-STEP · STANDARD</span><span class="type-icon">📊</span><h3>2-Step Standard</h3><div class="from-price">From <b>$15</b></div><p>Phase targets 10% + 5% · 8% static max loss · 4% daily loss with rolling 24-hour reset.</p><a class="btn btn-primary btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">1-STEP · PRO</span><span class="type-icon">🛡️</span><h3>1-Step Pro</h3><div class="from-price">From <b>$15</b></div><p>6% target · 6% trailing equity max loss · 3% equity daily loss. Funded consistency: 50%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">INSTANT · PRO</span><span class="type-icon">📈</span><h3>Instant Pro</h3><div class="from-price">From <b>$20</b></div><p>Instant access · 5% trailing equity max loss · 2% equity daily loss. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">2-STEP · PRO</span><span class="type-icon">🚀</span><h3>2-Step Pro</h3><div class="from-price">From <b>$25</b></div><p>Phase targets 6% + 6% · 6% static max loss · 3% daily loss.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">INSTANT · STANDARD</span><span class="type-icon">⚡</span><h3>Instant Standard</h3><div class="from-price">From <b>$25</b></div><p>Instant access · 5% static max loss · no daily loss limit. Closed positions only; no restart. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">1-STEP · STANDARD</span><span class="type-icon">🎯</span><h3>1-Step Standard</h3><div class="from-price">From <b>$30</b></div><p>10% target · 5% static max loss · 3% static daily loss. 3 profitable days at 0.25% minimum. Funded consistency: 50%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
+      <article class="card challenge-card"><span class="type-label">INSTANT · PLUS</span><span class="type-icon">⚡</span><h3>Instant Plus</h3><div class="from-price">From <b>$30</b></div><p>Instant access · 3% static max loss · 1% static daily loss. Funded consistency: 30%.</p><a class="btn btn-outline btn-block" href="challenges.html">Choose program</a></article>
     
     </div>
   </div>
@@ -424,14 +160,14 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
 <section class="section" id="account-sizes"><div class="container">
 <div class="section-heading"><div class="eyebrow">Choose Your Account</div><h2>Account Sizes & <span class="gold">Pricing</span></h2><p>Choose from eight available account sizes, including the $200,000 and $300,000 options. Each program has its own starting price, shown on the Challenges page.</p></div>
 <div class="account-grid">
-<article class="card account-card"><p>STARTER</p><div class="account-size">$2,500</div><div class="small-note">All 7 programs available</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card featured"><p>POPULAR</p><div class="account-size">$5,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-primary btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>GROWTH</p><div class="account-size">$10,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>ADVANCED</p><div class="account-size">$25,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>PRO</p><div class="account-size">$50,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>ELITE</p><div class="account-size">$100,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>PREMIUM</p><div class="account-size">$200,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
-<article class="card account-card"><p>INSTITUTIONAL</p><div class="account-size">$300,000</div><div class="small-note">Program-based pricing · Highest tier</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Starter</p><div class="account-size">$2,500</div><div class="small-note">All 7 programs available</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card featured"><p>Popular</p><div class="account-size">$5,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-primary btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Growth</p><div class="account-size">$10,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Advanced</p><div class="account-size">$25,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Pro</p><div class="account-size">$50,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Elite</p><div class="account-size">$100,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Premium</p><div class="account-size">$200,000</div><div class="small-note">Program-based pricing</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
+<article class="card account-card"><p>Institutional</p><div class="account-size">$300,000</div><div class="small-note">Program-based pricing · Highest tier</div><a class="btn btn-outline btn-block" href="challenges.html">View Pricing</a></article>
 </div>
 <p class="muted" style="text-align:center;margin-top:22px">Available sizes: $2,500 · $5,000 · $10,000 · $25,000 · $50,000 · $100,000 · $200,000 · $300,000. Visit Challenges for exact program pricing and eligible discounts.</p>
 </div></section>
@@ -447,8 +183,8 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
 <li><strong>WFT Milestones:</strong> Earn listed wallet rewards for eligible challenge passes, verified purchases and payout milestones.</li>
 <li><strong>Admin Review:</strong> Proof-based tasks are credited only after review and approval; milestone rewards are tracked in your dashboard.</li>
 <li><strong>Wallet Use:</strong> Apply available wallet balance at challenge checkout. Wallet credits are not cash withdrawals.</li>
-</ul><a class="btn btn-primary" href="register.html">Join WFT Rewards ↗</a> <a class="btn btn-outline" href="wallet.html">View Wallet ↗</a> <a class="btn btn-outline" href="Login.html">Log In</a></div>
-<div class="reward-highlight"><strong>$0.50</strong><span>PER APPROVED FOLLOW / SOCIAL POST TASK</span><div class="reward-limit">MORE WAYS TO EARN<div><span>Challenge pass, purchase and payout milestone rewards are listed in your Rewards Center.</span></div></div></div>
+</ul><a class="btn btn-primary" href="register.html">Join WFT Rewards</a> <a class="btn btn-outline" href="wallet.html">View Wallet</a> <a class="btn btn-outline" href="Login.html">Log In</a></div>
+<div class="reward-highlight"><strong>$0.50</strong><span>per approved follow or social post task</span><div class="reward-limit">More ways to earn<div><span>Challenge pass, purchase and payout milestone rewards are listed in your Rewards Center.</span></div></div></div>
 </div></div></section>
 
 <!-- TRADING RULES -->
@@ -483,8 +219,8 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
 
     <div class="challenge-types">
       <article class="card">
-        <span class="type-label">1-STEP FUNDED ACCOUNT</span>
-        <h3>80% Trader Profit Split</h3>
+        <span class="type-label">1-Step funded account</span>
+        <h3><span class="split">80%</span> Trader profit split</h3>
         <ul>
           <li>Trader receives 80% of eligible profit</li>
           <li>Company share: 20%</li>
@@ -495,8 +231,8 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
       </article>
 
       <article class="card">
-        <span class="type-label">2-STEP FUNDED ACCOUNT</span>
-        <h3>85% Trader Profit Split</h3>
+        <span class="type-label">2-Step funded account</span>
+        <h3><span class="split">85%</span> Trader profit split</h3>
         <ul>
           <li>Trader receives 85% of eligible profit</li>
           <li>Company share: 15%</li>
@@ -506,8 +242,8 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
       </article>
 
       <article class="card">
-        <span class="type-label">INSTANT FUNDING ACCOUNT</span>
-        <h3>75% Trader Profit Split</h3>
+        <span class="type-label">Instant funding account</span>
+        <h3><span class="split">75%</span> Trader profit split</h3>
         <ul>
           <li>Trader receives 75% of eligible profit</li>
           <li>Company share: 25%</li>
@@ -620,7 +356,7 @@ footer .footer-col a,footer .footer-brand p,footer .footer-bottom{color:#9eafc5!
         with WE FUNDED TRADER.
       </p>
       <div class="hero-buttons">
-        <a class="btn btn-primary" href="register.html">Create Account ↗</a>
+        <a class="btn btn-primary" href="register.html">Create Account</a>
         <a class="btn btn-outline" href="challenges.html">View Challenges</a>
       </div>
     </div>
