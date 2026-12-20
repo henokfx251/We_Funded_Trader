@@ -49,6 +49,7 @@ body{min-height:100svh;display:grid;place-items:center;padding:24px 16px!importa
 }
 </style>
 <link rel="stylesheet" href="wft-layout-refresh.css?v=1">
+<link rel="stylesheet" href="wft-theme.css?v=1">
 </head>
 <body>
   <main class="auth-shell">
@@ -72,11 +73,11 @@ body{min-height:100svh;display:grid;place-items:center;padding:24px 16px!importa
           <label for="password">Password</label>
           <div class="input-wrap">
             <input class="password-input" id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
-            <button class="toggle-password" type="button" data-toggle="password" aria-label="Show password">SHOW</button>
+            <button class="toggle-password" type="button" data-toggle="password" aria-label="Show password">Show</button>
           </div>
         </div>
         <div class="form-row"><a class="forgot-password-link" href="forgot-password.html">Forgot Password? — Reset it here</a></div>
-        <button class="submit" id="loginButton" type="submit">LOG IN TO ACCOUNT</button>
+        <button class="submit" id="loginButton" type="submit">Log in</button>
         <p class="message" id="loginMessage" role="status" aria-live="polite"></p>
       </form>
 
@@ -104,7 +105,7 @@ body{min-height:100svh;display:grid;place-items:center;padding:24px 16px!importa
     document.querySelector('[data-toggle="password"]').addEventListener("click", (event) => {
       const visible = passwordInput.type === "text";
       passwordInput.type = visible ? "password" : "text";
-      event.currentTarget.textContent = visible ? "SHOW" : "HIDE";
+      event.currentTarget.textContent = visible ? "Show" : "Hide";
       event.currentTarget.setAttribute("aria-label", visible ? "Show password" : "Hide password");
     });
 
@@ -121,7 +122,7 @@ body{min-height:100svh;display:grid;place-items:center;padding:24px 16px!importa
       }
 
       loginButton.disabled = true;
-      loginButton.textContent = "SIGNING IN...";
+      loginButton.textContent = "Signing in…";
       showMessage("Please wait while we securely sign you in.");
 
       try {
@@ -175,7 +176,7 @@ body{min-height:100svh;display:grid;place-items:center;padding:24px 16px!importa
       } catch (error) {
         showMessage(error.message || "Login failed. Please try again.", "error");
         loginButton.disabled = false;
-        loginButton.textContent = "LOG IN TO ACCOUNT";
+        loginButton.textContent = "Log in";
       }
     });
   </script>
