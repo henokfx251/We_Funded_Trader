@@ -44,9 +44,9 @@
   --wft-gold-deep:#8f6a12;
   --wft-gold-soft:#fbf1d6;
 
-  --wft-action:#155eef;
-  --wft-action-hover:#0f4bc4;
-  --wft-action-soft:#eaf1ff;
+  --wft-action:#0a1a33;
+  --wft-action-hover:#183259;
+  --wft-action-soft:#e9eef7;
 
   --wft-paper:#f3f5f9;
   --wft-card:#ffffff;
@@ -349,7 +349,7 @@ html body :is(.topbar){
   background:var(--wft-card)!important;color:var(--wft-ink)!important;border-bottom:1px solid var(--wft-line)!important;box-shadow:none!important;backdrop-filter:none;
 }
 html body :is(.main,.content){background:var(--wft-paper)!important;color:var(--wft-ink)!important}
-html body :is(.avatar){background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cfdcff!important}
+html body :is(.avatar){background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cdd7e8!important}
 
 
 /* simple pages (challenges, wallet, giveaway, ...) use <header><nav><a> */
@@ -426,7 +426,7 @@ html body :is(.auth-shell .form-row a,.auth-shell .forgot-password-link){
   background:transparent!important;border:0!important;padding:4px 0!important;color:var(--wft-action)!important;font-weight:700!important;
 }
 html body :is(.auth-shell .toggle-password){
-  background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cfdcff!important;border-radius:8px!important;font-weight:700!important;
+  background:var(--wft-action-soft)!important;color:var(--wft-action)!important;border:1px solid #cdd7e8!important;border-radius:8px!important;font-weight:700!important;
 }
 html body :is(.auth-shell>.back,.auth-shell>a.back){color:var(--wft-on-navy)!important}
 html body :is(.auth-shell>.footer,.auth-shell>footer.footer){background:transparent!important;color:var(--wft-on-navy-muted)!important}
@@ -440,6 +440,17 @@ html body :is(.input-wrap .toggle-password){
 }
 html body :is(.auth-shell>.back,.auth-shell>a.back){display:block;margin:22px 0 6px;text-align:center;text-decoration:none}
 html body :is(.auth-shell>.footer,.auth-shell>footer.footer){text-align:center;font-size:13px}
+
+
+/* with one brand colour, links in running text need more than colour to read as links */
+html body :is(p,li,.note,.subtitle,.switch,.small-note) a:not(.btn){text-decoration:underline;text-underline-offset:3px}
+html body :is(footer,header,.sidebar,.hero,.final-cta,.nav-links) a{text-decoration:none}
+
+/* selected / promo states on the challenges page: neutral paper and gold, no tinted blue */
+html body :is(.promo):not(.promo-wrap .promo){background:var(--wft-gold-soft)!important;border:1px solid #ecd48f!important;border-left:6px solid var(--wft-gold)!important;color:var(--wft-ink)!important}
+html body :is(.promo):not(.promo-wrap .promo) :is(strong,p,b){color:var(--wft-ink)!important}
+html body :is(.program.active,.size-btn.active){border-color:var(--wft-navy)!important;box-shadow:0 0 0 1px var(--wft-navy)!important}
+html body :is(.program.active){background:var(--wft-paper)!important;background-image:none!important}
 
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){

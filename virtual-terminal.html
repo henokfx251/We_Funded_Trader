@@ -11,7 +11,7 @@
 <title>WFT Trading Terminal</title>
 
 <style>
-:root{--bg:#050a13;--panel:#0b1524;--panel2:#101f32;--line:#24364b;--gold:#155eef;--gold2:#bfdbfe;--blue:#55a8ff;--text:#f5f8fc;--muted:#91a9c2;--green:#28d7a0;--red:#ff6474}
+:root{--bg:#050a13;--panel:#0b1524;--panel2:#101f32;--line:#24364b;--gold:#0a1a33;--gold2:#d5deec;--blue:#55a8ff;--text:#f5f8fc;--muted:#91a9c2;--green:#28d7a0;--red:#ff6474}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 55% -20%,#183653 0,transparent 48%),var(--bg);color:var(--text);font:14px Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
 button,input,select{font:inherit}button{cursor:pointer}
 .top{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid var(--line);background:#07111ff2;position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
@@ -21,7 +21,7 @@ main{max-width:1600px;margin:auto;padding:16px 18px 34px}
 .accountbar{display:grid;grid-template-columns:minmax(210px,1.4fr) repeat(4,minmax(100px,1fr));gap:9px;margin-bottom:12px}
 .panel{background:linear-gradient(145deg,#102137,#091421);border:1px solid #263b52;border-radius:13px;padding:12px;min-width:0;box-shadow:0 10px 28px #0005}
 .metric-label{font-size:9px;color:#9aafc5;text-transform:uppercase;letter-spacing:.85px;font-weight:700}.metric{font-size:19px;font-weight:750;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metric.gold{color:var(--gold2)}.metric.green{color:var(--green)}.metric.red{color:var(--red)}.hint{font-size:10px;color:#9aadc1;margin-top:4px;font-weight:400}
-select,input{background:#071321;color:var(--text);border:1px solid #2a4059;border-radius:8px;padding:10px;width:100%;outline:none}select:focus,input:focus{border-color:var(--gold);box-shadow:0 0 0 2px #155eef20}
+select,input{background:#071321;color:var(--text);border:1px solid #2a4059;border-radius:8px;padding:10px;width:100%;outline:none}select:focus,input:focus{border-color:var(--gold);box-shadow:0 0 0 2px #0a1a3320}
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}.side{position:sticky;top:78px;max-height:calc(100vh - 90px);overflow:auto;padding-right:2px}.chart-column{min-width:0}
 .chartpanel{padding:12px}.charttop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.marketpick{display:flex;align-items:center;gap:9px;min-width:0}.marketpick select{width:auto;min-width:155px;color:var(--gold2);font-weight:850}.quote{display:flex;gap:7px;font-size:10px;color:#a9bfd5}.quote b{color:#fff}
 .chartbox{height:560px;min-height:560px;display:block;position:relative;border:1px solid #29445f;border-radius:10px;overflow:hidden;background:#091522}.chartbox canvas{display:block;width:100%;height:100%;min-height:100%}.charttools{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.charttools button,.tab{background:#0a1828;color:#a9bfd5;border:1px solid #2b4058;border-radius:7px;padding:8px 10px;font-size:10px;font-weight:850}.charttools button.active,.tab.active{border-color:#438fe9;color:#b7d8ff;background:#142b45}
@@ -29,7 +29,7 @@ select,input{background:#071321;color:var(--text);border:1px solid #2a4059;borde
 .order-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}.order-tabs button{border-radius:8px;padding:10px;border:1px solid #33475d;background:#0a1726;color:#a8bdd2;font-size:11px;font-weight:900}.order-tabs button.active.buy{background:#0b3429;border-color:#249a70;color:#6ef0bd}.order-tabs button.active.sell{background:#361821;border-color:#a63e50;color:#ff8793}
 .mode-tabs{display:flex;gap:5px;margin-bottom:10px}.mode-tabs button{flex:1;background:#081421;border:1px solid #293e54;color:#a7bdd2;border-radius:7px;padding:8px 4px;font-size:9px;font-weight:850}.mode-tabs button.active{border-color:var(--blue);color:#9dccff;background:#10263c}
 .field{margin-top:9px}.field label{display:block;color:#a9bfd4;font-size:10px;font-weight:650;margin:0 0 5px}.field input{padding:10px;font-size:13px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.execute{width:100%;border:0;border-radius:9px;padding:13px;margin-top:12px;font-weight:800;letter-spacing:.3px;color:#fff;background:linear-gradient(135deg,#3b82f6,#2563eb);box-shadow:0 7px 20px #2563eb26}.execute.sell{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important;box-shadow:0 7px 20px #ef444433}.execute:disabled{opacity:.5;cursor:not-allowed}
+.execute{width:100%;border:0;border-radius:9px;padding:13px;margin-top:12px;font-weight:800;letter-spacing:.3px;color:#fff;background:linear-gradient(135deg,#0a1a33,#2563eb);box-shadow:0 7px 20px #2563eb26}.execute.sell{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important;box-shadow:0 7px 20px #ef444433}.execute:disabled{opacity:.5;cursor:not-allowed}
 .order-est{display:flex;justify-content:space-between;color:#9eb5cc;font-size:10px;margin-top:9px}.order-est b{color:#b7d8ff}
 .data-panel{margin-top:12px;padding:0;overflow:hidden}.tabs{display:flex;gap:4px;padding:10px;border-bottom:1px solid #263b52;overflow-x:auto}.tab{white-space:nowrap}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:650px;font-size:10px}th,td{text-align:left;padding:10px;border-bottom:1px solid #1e3147;white-space:nowrap}th{color:#8ea8c2;font-size:9px;text-transform:uppercase;letter-spacing:.7px}td{color:#d8e3ee}.positive{color:var(--green)!important}.negative{color:var(--red)!important}.mini{border:1px solid #40536a;background:#122238;color:#e7f0fa;border-radius:6px;padding:6px 8px;font-size:9px;font-weight:800}.empty{padding:24px;text-align:center;color:#8199b3;font-size:11px}
 .statusline{font-size:10px;color:#9bb4ce;min-height:15px;margin-top:8px}.statusline.error{color:#ff8994}.statusline.ok{color:#6ce3b4}
@@ -82,14 +82,14 @@ body:not(.terminal-locked) #terminalAccessGate{display:none}
 .trade-screen .back-chart{color:#83bdff!important}
 @media(max-width:760px){.trade-screen .trade-ticket{padding:12px!important}.trade-screen .trade-ticket-head{gap:8px;align-items:flex-start}.trade-screen .trade-ticket-head>div:last-child{max-width:65%}.trade-screen .trade-ticket-head select{max-width:100%!important}}
 /* WFT LIGHT TERMINAL SHELL — chart canvas intentionally remains dark */
-:root{--bg:#f4f7fc;--panel:#fff;--panel2:#eef4ff;--line:#d9e2ef;--text:#17243b;--muted:#5b6b82;--gold:#155eef;--gold2:#155eef;--blue:#155eef}
+:root{--bg:#f4f7fc;--panel:#fff;--panel2:#eef4ff;--line:#d9e2ef;--text:#17243b;--muted:#5b6b82;--gold:#0a1a33;--gold2:#0a1a33;--blue:#0a1a33}
 body{background:var(--bg)!important;color:var(--text)!important}.top{background:rgba(255,255,255,.96)!important;color:#17243b!important;border-color:var(--line)!important}
-.brand,.brand small{color:#155eef!important}.toplink{color:#34445f!important;background:#f7faff!important;border-color:var(--line)!important}
+.brand,.brand small{color:#0a1a33!important}.toplink{color:#34445f!important;background:#f7faff!important;border-color:var(--line)!important}
 .panel,.data-panel{background:#fff!important;color:#17243b!important;border-color:var(--line)!important;box-shadow:0 5px 18px rgba(25,55,100,.05)!important}
 .metric-label,.hint,.muted,.empty,.field label,.order-est,.statusline,.trade-disclaimer,.demo-quote .quote-note{color:#64748b!important}.metric,.chart-screen-title,.side h2,.trade-ticket h2{color:#17243b!important}
 select,input{background:#fff!important;color:#17243b!important;border-color:#cbd7e7!important}.chartbox{background:#0b1726!important}
 .charttools button,.tab,.view-tab,.mode-tabs button,.order-tabs button{background:#f3f6fb!important;color:#42536d!important;border-color:#d4deeb!important}
-.charttools button.active,.tab.active,.view-tab.active{background:#e4efff!important;color:#155eef!important;border-color:#8fb4f5!important}
+.charttools button.active,.tab.active,.view-tab.active{background:#e4efff!important;color:#0a1a33!important;border-color:#8fb4f5!important}
 .order-tabs button.active.buy{background:#e7f8f0!important;color:#147447!important}.order-tabs button.active.sell{background:#fff0f1!important;color:#b42332!important}
 th{color:#64748b!important}td{color:#34445f!important;border-color:#e5ebf3!important}.rule,.disclaimer,.demo-quote,.confirm-box,.confirm-item{background:#fff!important;color:#17243b!important;border-color:var(--line)!important}
 .rule b,.confirm-title,.confirm-item b{color:#17243b!important}.rule span,.confirm-sub,.confirm-warning,.confirm-item span,.demo-quote span,.demo-quote .quote-note{color:#64748b!important}.confirm-overlay{background:#17243b99!important}
@@ -170,7 +170,7 @@ td{color:#e6edf7!important}
 <style id="wft-light-terminal-override">
 /* Enforce WFT light surfaces without changing demo-trading behavior. */
 html,body{background:#fff!important;color:#111827!important;color-scheme:light!important}
-html body .top{background:#155eef!important;color:#fff!important;border-color:#155eef!important}
+html body .top{background:#0a1a33!important;color:#fff!important;border-color:#0a1a33!important}
 html body .top *{color:#fff!important}
 html body .trade-screen .trade-ticket,
 html body .trade-screen .data-panel,
@@ -201,8 +201,8 @@ html body .trade-screen select optgroup{background:#fff!important;color:#111827!
 html body .trade-screen button,
 html body .chart-screen button,
 html body .terminal-view button{
- background:#155eef!important;background-color:#155eef!important;background-image:none!important;
- color:#fff!important;border:1px solid #155eef!important;box-shadow:none!important
+ background:#0a1a33!important;background-color:#0a1a33!important;background-image:none!important;
+ color:#fff!important;border:1px solid #0a1a33!important;box-shadow:none!important
 }
 html body .trade-screen .order-tabs button.active.buy{background:#dcfce7!important;color:#166534!important;border-color:#16a34a!important}
 html body .trade-screen .order-tabs button.active.sell{background:#fee2e2!important;color:#991b1b!important;border-color:#dc2626!important}
@@ -243,14 +243,14 @@ html body .chart-footnote{color:#64748b!important}
 <style id="wft-terminal-no-black-final">
 /* WFT terminal final light interface: no black/dark page panels.
    TradingView is already configured with theme:"light". */
-:root{color-scheme:light!important;--bg:#f4f7fb;--panel:#fff;--panel2:#f8faff;--line:#dbe3ee;--text:#111827;--muted:#64748b;--gold:#155eef;--gold2:#155eef;--blue:#155eef}
+:root{color-scheme:light!important;--bg:#f4f7fb;--panel:#fff;--panel2:#f8faff;--line:#dbe3ee;--text:#111827;--muted:#64748b;--gold:#0a1a33;--gold2:#0a1a33;--blue:#0a1a33}
 html,body{min-height:100%;background:#f4f7fb!important;background-image:none!important;color:#111827!important;color-scheme:light!important}
 body{font-family:Inter,Arial,sans-serif!important}
-.top{background:#155eef!important;background-image:none!important;color:#fff!important;border-bottom:1px solid #155eef!important;backdrop-filter:none!important}
+.top{background:#0a1a33!important;background-image:none!important;color:#fff!important;border-bottom:1px solid #0a1a33!important;backdrop-filter:none!important}
 .top *,.brand,.brand small{color:#fff!important}
 .toplink{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.6)!important}
-.simtag{background:#fff!important;color:#155eef!important;border:1px solid #fff!important}
-.simtag *{color:#155eef!important}
+.simtag{background:#fff!important;color:#0a1a33!important;border:1px solid #fff!important}
+.simtag *{color:#0a1a33!important}
 main{background:#f4f7fb!important;color:#111827!important}
 body .panel,body .data-panel,body .trade-ticket,body .confirm-box,body #terminalAccessGate .gate-card,
 body .rule,body .disclaimer,body .confirm-item,body .demo-quote,body .trade-symbol-pill,
@@ -275,8 +275,8 @@ body input,body select,body textarea,body .trade-screen input,body .trade-screen
 body select option,body select optgroup{background:#fff!important;color:#111827!important}
 body button,body .view-tab,body .tab,body .charttools button,body .mode-tabs button,body .order-tabs button,
 body .open-trade,body .execute,body .fullscreen-btn,body .mini,body .cancel-trade,body .back-chart{
- background:#155eef!important;background-color:#155eef!important;background-image:none!important;
- color:#fff!important;border:1px solid #155eef!important;box-shadow:none!important
+ background:#0a1a33!important;background-color:#0a1a33!important;background-image:none!important;
+ color:#fff!important;border:1px solid #0a1a33!important;box-shadow:none!important
 }
 body button:disabled{opacity:.48!important}
 body .view-tab.active,body .tab.active,body .charttools button.active,body .mode-tabs button.active{
@@ -294,7 +294,7 @@ body #terminalAccessGate{background:#f4f7fb!important}
 body #terminalAccessGate .gate-card{background:#fff!important;color:#111827!important}
 body #terminalAccessGate h1{color:#111827!important}
 body #terminalAccessGate p{color:#64748b!important}
-body #terminalAccessGate a{background:#155eef!important;color:#fff!important}
+body #terminalAccessGate a{background:#0a1a33!important;color:#fff!important}
 body .trade-screen .trade-symbol-pill,body .demo-quote,body .confirm-item,body .rule,body .disclaimer{background:#f8faff!important;color:#111827!important}
 body .trade-screen .trade-symbol-pill *,body .demo-quote *,body .confirm-item *,body .rule *,body .disclaimer *{color:#111827!important}
 @media(max-width:700px){
@@ -308,7 +308,7 @@ body .trade-screen .trade-symbol-pill *,body .demo-quote *,body .confirm-item *,
 /* Open Trade: enforce consistent light surfaces and readable contrast. */
 html,body{background:#f4f7fb!important;color:#111827!important;color-scheme:light!important}
 main,.trade-screen,.trade-layout{background:#f4f7fb!important;color:#111827!important}
-.top{background:#155eef!important;color:#fff!important}
+.top{background:#0a1a33!important;color:#fff!important}
 .top *{color:#fff!important}
 .trade-screen .trade-ticket,
 .trade-screen .data-panel,
@@ -354,16 +354,16 @@ main,.trade-screen,.trade-layout{background:#f4f7fb!important;color:#111827!impo
 .trade-screen .execute,
 .trade-screen .cancel-trade,
 .trade-screen .back-chart{
- background:#155eef!important;background-color:#155eef!important;background-image:none!important;
- color:#fff!important;border:1px solid #155eef!important;box-shadow:none!important
+ background:#0a1a33!important;background-color:#0a1a33!important;background-image:none!important;
+ color:#fff!important;border:1px solid #0a1a33!important;box-shadow:none!important
 }
 .trade-screen button:disabled{opacity:.5!important}
 .trade-screen .order-tabs button.active.buy,
 .trade-screen .order-tabs button.active.sell,
 .trade-screen .mode-tabs button.active,
-.trade-screen .tab.active{background:#155eef!important;color:#fff!important;border-color:#155eef!important}
-.trade-screen .execute.sell{background:#155eef!important;color:#fff!important;border-color:#155eef!important}
-.trade-screen .trade-symbol-pill{background:#eff6ff!important;color:#111827!important;border-color:#bfdbfe!important}
+.trade-screen .tab.active{background:#0a1a33!important;color:#fff!important;border-color:#0a1a33!important}
+.trade-screen .execute.sell{background:#0a1a33!important;color:#fff!important;border-color:#0a1a33!important}
+.trade-screen .trade-symbol-pill{background:#eff6ff!important;color:#111827!important;border-color:#d5deec!important}
 .trade-screen .demo-quote{background:#f8faff!important}
 .trade-screen .demo-quote b{color:#111827!important}
 .trade-screen th{background:#f3f6fb!important;color:#334155!important}
@@ -374,8 +374,8 @@ main,.trade-screen,.trade-layout{background:#f4f7fb!important;color:#111827!impo
 #terminalAccessGate{background:#f4f7fb!important}
 #terminalAccessGate .gate-card{background:#fff!important;color:#111827!important;border-color:#dbe3ee!important}
 #terminalAccessGate .gate-card *{color:#111827!important}
-#terminalAccessGate .gate-card a{background:#155eef!important;color:#fff!important}
-body .metric.gold{color:#155eef!important}
+#terminalAccessGate .gate-card a{background:#0a1a33!important;color:#fff!important}
+body .metric.gold{color:#0a1a33!important}
 @media(max-width:760px){
  .trade-screen .trade-layout{grid-template-columns:minmax(0,1fr)!important}
  .trade-screen .trade-ticket{width:100%!important}
