@@ -128,7 +128,7 @@ button.primary:disabled{background:#183259!important;color:#ffffff!important}
 
 </section>
 <section class="panel">
-<label for="coupon">Coupon Code</label><input id="coupon" placeholder="Enter coupon code (e.g. NEW50)" autocomplete="off">
+<label for="coupon">Coupon Code</label><input type="text" id="coupon" placeholder="Enter coupon code (e.g. NEW50)" autocomplete="off">
 <button class="primary" type="button" onclick="applyCoupon()">Apply Coupon</button><div id="couponMessage" class="message"></div>
 <div class="price" id="price">$15.00</div><p class="note" id="discountNote" style="text-align:center">Price is calculated from the selected program's $2,500 base price.</p>
 <div id="agreementArea" class="agreement-area"><label class="agreement-label"><input type="checkbox" id="agreeRules"> <span>I have read and agree to the selected program rules.</span></label><div id="agreementMessage" class="agreement-message">Please review the rules below and tick this box to continue.</div></div><button class="primary" id="checkoutButton" style="width:100%" onclick="checkout()" disabled>Continue to Checkout</button><div id="checkoutMessage" class="message"></div>
