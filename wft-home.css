@@ -309,3 +309,17 @@ footer{padding:clamp(40px,5vw,64px) 0 28px}
   .corridor-steps small{font-size:12px}
   .nav-actions .btn-outline{display:none}
 }
+
+/* ---- homepage polish ---- */
+html body .challenge-card.featured .btn,html body .challenge-card.featured a.btn-primary{background:var(--wft-gold)!important;color:var(--wft-navy)!important;border:0!important;justify-self:end;align-self:center;padding:12px 22px!important;font-weight:800}
+.terminal-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.terminal-split .platform-box{margin:0}
+.terminal-preview{background:var(--wft-navy);border:1px solid var(--wft-navy-line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(10,26,51,.25)}
+.tp-bar{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--wft-navy-2);border-bottom:1px solid var(--wft-navy-line);color:var(--wft-on-navy);font-size:13px;flex-wrap:wrap}
+.tp-dot{width:8px;height:8px;border-radius:50%;background:var(--wft-profit)}
+.tp-tf{display:flex;gap:4px;margin-left:6px}.tp-tf i{font-style:normal;padding:3px 8px;border-radius:6px;color:var(--wft-on-navy-muted);font-size:12px}.tp-tf i.on{background:var(--wft-navy-3);color:#fff}
+.tp-badge{margin-left:auto;background:var(--wft-gold);color:var(--wft-navy);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800}
+.tp-chart{display:block;width:100%;height:auto;padding:8px 8px 0}
+.tp-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px 14px;color:var(--wft-on-navy-muted);font-size:12px}
+@media (max-width:900px){.terminal-split{grid-template-columns:1fr}}
+html body main .challenge-card.featured a.btn.btn-primary,html body .challenge-card.featured a.btn.btn-primary:hover{background:var(--wft-gold)!important;background-image:none!important;color:var(--wft-navy)!important}
