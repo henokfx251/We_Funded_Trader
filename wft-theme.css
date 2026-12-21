@@ -452,6 +452,29 @@ html body :is(.promo):not(.promo-wrap .promo) :is(strong,p,b){color:var(--wft-in
 html body :is(.program.active,.size-btn.active){border-color:var(--wft-navy)!important;box-shadow:0 0 0 1px var(--wft-navy)!important}
 html body :is(.program.active){background:var(--wft-paper)!important;background-image:none!important}
 
+
+/* ---------- fixes from the design review pass ---------- */
+
+/* small print on navy surfaces must stay light (the global .muted/small rule is for paper) */
+html body :is(.hero,.corridor,.final-cta,footer,.reward-highlight,.sidebar,.on-navy) :is(.muted,.small,small){color:var(--wft-on-navy-muted)!important}
+
+/* payout page: translucent dark boxes from the old dark theme become paper tiles */
+html body #page-payout :is(.payout-timing-grid>div,.payout-instant .payout-split>div,.payout-instant .payout-challenge-note){
+  background:var(--wft-paper)!important;background-image:none!important;border:1px solid var(--wft-line)!important;
+}
+html body #page-payout .payout-timing-grid strong{color:var(--wft-ink)!important;font-size:13px!important}
+html body #page-payout .payout-timing-grid small{color:var(--wft-muted)!important;font-size:12px!important}
+html body #page-payout .payout-timing-icon{background:var(--wft-gold-soft)!important;color:var(--wft-gold-deep)!important;border:1px solid #ecd48f}
+/* grids that declared more columns than they have cards */
+html body #page-payout .payout-stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (min-width:1100px){html body #page-payout .payout-program-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){html body #page-payout .payout-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){html body #page-payout .payout-timing-grid{grid-template-columns:1fr}}
+
+html body .auth-shell .back{color:var(--wft-on-navy-muted)!important}
+html body .auth-shell .back a{color:var(--wft-gold)!important;font-weight:700}
+html body :is(.card,.panel,.box,main section.card,.hero .card) :is(.muted,.small,small){color:var(--wft-muted)!important}
+html body #page-payout .payout-timing-icon{color:#6f4a07!important}
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
   html body *,html body *::before,html body *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
