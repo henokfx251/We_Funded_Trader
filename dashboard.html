@@ -11,7 +11,7 @@
 .wft-restart-campaign p{margin:0;color:#d4deeb;font-size:12px;line-height:1.6}
 .wft-restart-countdown{display:flex;gap:7px;margin-top:12px}
 .wft-restart-countdown span{min-width:53px;padding:8px 7px;border:1px solid rgba(232,184,75,.25);border-radius:8px;background:#091525;text-align:center;color:#fff;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}
-.wft-restart-countdown small{display:block;margin-top:3px;color:#aebbd0;font-size:9px;font-weight:500;text-transform:uppercase}
+.wft-restart-countdown small{display:block;margin-top:3px;color:#aebbd0;font-size:9px;font-weight:500;text-transform:none}
 .wft-restart-campaign .btn{white-space:nowrap}
 .wft-restart-campaign-copy{min-width:0;flex:1}
 .wft-restart-eligible-details{display:grid;gap:9px;margin-top:14px}
@@ -262,8 +262,8 @@ a { color:var(--gold); text-decoration:none; }
   display:block;
   color:var(--muted);
   font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:1px;
+  text-transform:none;
+  letter-spacing:0;
 }
 .certificate-meta strong{
   display:block;
@@ -980,14 +980,14 @@ body .btn-secondary *{color:#0a1a33!important}
 #page-certificate .certificate-paper:after{content:"WE FUNDED TRADER";position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-family:Arial,sans-serif;font-weight:900;font-size:clamp(28px,7vw,82px);letter-spacing:5px;color:rgba(10,26,51,.035);white-space:nowrap;z-index:-1;pointer-events:none}
 #page-certificate .certificate-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:clamp(8px,1.5vw,18px);color:#0a1a33;font-family:Arial,sans-serif;font-size:clamp(12px,1.7vw,18px);font-weight:900;letter-spacing:2.4px}
 #page-certificate .certificate-brand-mark{width:clamp(30px,4vw,44px);height:clamp(30px,4vw,44px);display:grid;place-items:center;border:2px solid #c6a354;outline:1px solid rgba(198,163,84,.5);outline-offset:3px;color:#0a1a33;font-family:Georgia,serif;font-size:clamp(14px,2vw,21px);font-weight:900}
-#page-certificate .certificate-kicker{margin:3px 0;color:#a17b2e;font-family:Arial,sans-serif;font-size:clamp(8px,.95vw,11px);font-weight:800;letter-spacing:clamp(1px,.3vw,3px);text-transform:uppercase}
-#page-certificate .certificate-title{margin:clamp(8px,1.5vw,18px) 0;color:#0a1a33;font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,4vw,43px);font-weight:700;letter-spacing:.4px;line-height:1.08;text-transform:uppercase}
+#page-certificate .certificate-kicker{margin:3px 0;color:#a17b2e;font-family:Arial,sans-serif;font-size:clamp(8px,.95vw,11px);font-weight:800;letter-spacing:clamp(1px,.3vw,3px);text-transform:none}
+#page-certificate .certificate-title{margin:clamp(8px,1.5vw,18px) 0;color:#0a1a33;font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,4vw,43px);font-weight:700;letter-spacing:0;line-height:1.08;text-transform:none}
 #page-certificate .certificate-copy{max-width:760px;margin:clamp(5px,1vw,12px) auto;color:#5a6a82;font-family:Georgia,"Times New Roman",serif;font-size:clamp(10px,1.35vw,15px);line-height:1.65;text-align:center}
 #page-certificate .certificate-recipient{display:inline-block;align-self:center;max-width:90%;margin:clamp(5px,1vw,12px) 0;padding:0 16px 7px;border-bottom:2px solid #c6a354;color:#0a1a33;font-family:Georgia,"Times New Roman",serif;font-size:clamp(21px,3.6vw,38px);font-weight:700;letter-spacing:.4px;text-align:center;overflow-wrap:anywhere}
 #page-certificate .certificate-meta{display:flex;justify-content:center;gap:clamp(12px,3vw,42px);margin:clamp(9px,1.7vw,20px) 0 0}
 #page-certificate .certificate-meta div{min-width:0;padding:4px 12px;border:0;border-left:1px solid #d7c18d;border-radius:0;text-align:center}
 #page-certificate .certificate-meta div:first-child{border-left:0}
-#page-certificate .certificate-meta small{display:block;color:#8b7650;font-family:Arial,sans-serif;font-size:clamp(7px,.8vw,9px);font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
+#page-certificate .certificate-meta small{display:block;color:#8b7650;font-family:Arial,sans-serif;font-size:clamp(7px,.8vw,9px);font-weight:800;letter-spacing:0;text-transform:none}
 #page-certificate .certificate-meta strong{display:block;margin-top:4px;color:#28436f;font-family:Arial,sans-serif;font-size:clamp(9px,1.1vw,12px);overflow-wrap:anywhere}
 #page-certificate .certificate-footer{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-top:clamp(10px,2vw,24px);padding:0 clamp(5px,2vw,24px)}
 #page-certificate .certificate-signature{min-width:0;width:34%;padding-top:7px;border-top:1px solid #9b8659;color:#5a6a82;font-family:Arial,sans-serif;font-size:clamp(7px,.9vw,10px);line-height:1.5;text-align:center}
@@ -1008,17 +1008,17 @@ body .btn-secondary *{color:#0a1a33!important}
 <aside class="sidebar" id="sidebar">
   <div class="brand">
     WE FUNDED TRADER
-    <small>TRADER DASHBOARD</small>
+    <small>Trader dashboard</small>
   </div>
 
-  <div class="nav-label">MAIN MENU</div>
+  <div class="nav-label">Main menu</div>
   <a class="nav-btn active" href="customer-overview.html" data-page="overview"><span class="ico">⌂</span>Overview</a>
   <a class="nav-btn" href="customer-challenge.html" data-page="challenge"><span class="ico">▤</span>Challenge</a>
   <a class="nav-btn" href="customer-accounts.html" data-page="accounts"><span class="ico">▣</span>My Accounts</a>
   <a class="nav-btn" href="customer-orders.html" data-page="orders"><span class="ico">▧</span>My Orders</a>
   <a class="nav-link" href="virtual-terminal.html"><span class="ico">⌁</span>Trading Terminal</a>
 
-  <div class="nav-label">SERVICES</div>
+  <div class="nav-label">Services</div>
   <a class="nav-btn" href="customer-kyc.html" data-page="kyc"><span class="ico">◈</span>KYC Verification</a>
   <a class="nav-btn" href="customer-certificate.html" data-page="certificate"><span class="ico">♧</span>Certificate</a>
   <a class="nav-btn" href="customer-payout.html" data-page="payout"><span class="ico">$</span>Payout</a>
@@ -1028,7 +1028,7 @@ body .btn-secondary *{color:#0a1a33!important}
   <a class="nav-btn" href="customer-affiliate.html" data-page="affiliate"><span class="ico">♧</span>Affiliate</a>
   <a class="nav-btn" href="customer-support.html" data-page="support"><span class="ico">✉</span>Support & FAQ</a>
 
-  <div class="nav-label">ACCOUNT</div>
+  <div class="nav-label">Account</div>
   <a class="nav-btn" href="customer-settings.html" data-page="settings"><span class="ico">⚙</span>Settings</a>
   <button class="nav-btn logout" type="button" id="logoutBtn"><span class="ico">⇥</span><span id="logoutText">Logout</span></button>
 </aside>
@@ -1291,7 +1291,7 @@ body .btn-secondary *{color:#0a1a33!important}
 <section class="page" id="page-payout">
   <div class="welcome payout-welcome">
     <div>
-      <span class="payout-kicker">WE FUNDED TRADER · PROFIT WITHDRAWAL</span>
+      <span class="payout-kicker">WE FUNDED TRADER · profit withdrawal</span>
       <h1>Payout Center</h1>
       <p class="muted">Review your funded-program rules, check eligibility and request your trading profit.</p>
     </div>
@@ -1301,17 +1301,17 @@ body .btn-secondary *{color:#0a1a33!important}
   <div class="panel payout-rules-card payout-hero">
     <div class="payout-section-heading">
       <div>
-        <span class="payout-kicker">KNOW YOUR RULES</span>
+        <span class="payout-kicker">Know your rules</span>
         <h3>Funded Account Payout Rules</h3>
         <p class="muted small">Your profit split and consistency requirement depend on your funding program.</p>
       </div>
-      <span class="payout-rule-tag">WFT OFFICIAL RULES</span>
+      <span class="payout-rule-tag">WFT official rules</span>
     </div>
 
     <div class="grid-2 payout-program-grid">
       <article class="info-card payout-program payout-one-step">
         <div class="payout-program-top">
-          <span class="payout-program-label">EVALUATION → FUNDED</span>
+          <span class="payout-program-label">Evaluation → funded</span>
           <span class="payout-program-mark">01</span>
         </div>
         <h3>1-Step Funded</h3>
@@ -1333,7 +1333,7 @@ body .btn-secondary *{color:#0a1a33!important}
 
       <article class="info-card payout-program payout-two-step">
         <div class="payout-program-top">
-          <span class="payout-program-label">EVALUATION → FUNDED</span>
+          <span class="payout-program-label">Evaluation → funded</span>
           <span class="payout-program-mark">02</span>
         </div>
         <h3>2-Step Funded</h3>
@@ -1354,7 +1354,7 @@ body .btn-secondary *{color:#0a1a33!important}
 
       <article class="info-card payout-program payout-instant">
         <div class="payout-program-top">
-          <span class="payout-program-label">DIRECT FUNDING</span>
+          <span class="payout-program-label">Direct funding</span>
           <span class="payout-program-mark">03</span>
         </div>
         <h3>Instant Funding</h3>
@@ -1394,11 +1394,11 @@ body .btn-secondary *{color:#0a1a33!important}
   <div class="panel payout-request-panel">
     <div class="payout-section-heading">
       <div>
-        <span class="payout-kicker">WITHDRAW YOUR PROFITS</span>
+        <span class="payout-kicker">Withdraw your profits</span>
         <h3>Request a Payout</h3>
         <p class="muted small">Select an eligible funded account and provide your USDT wallet details.</p>
       </div>
-      <span class="payout-step-indicator">STEP 01 · REQUEST</span>
+      <span class="payout-step-indicator">Step 01 · request</span>
     </div>
     <form id="payoutForm" class="payout-form">
       <label for="payoutAccount">Select Funded Trading Account</label>
@@ -1442,8 +1442,8 @@ body .btn-secondary *{color:#0a1a33!important}
 
   <div class="panel payout-history-panel">
     <div class="payout-section-heading">
-      <div><span class="payout-kicker">YOUR RECORDS</span><h3>Payout History</h3></div>
-      <span class="payout-history-label">REQUEST TRACKER</span>
+      <div><span class="payout-kicker">Your records</span><h3>Payout History</h3></div>
+      <span class="payout-history-label">Request tracker</span>
     </div>
     <div class="table-wrap">
       <table>
@@ -1458,7 +1458,7 @@ body .btn-secondary *{color:#0a1a33!important}
 <section class="page" id="page-reward">
   <div class="welcome dashboard-welcome">
     <div>
-      <div class="welcome-kicker">WE FUNDED TRADER · REWARD PROGRAM</div>
+      <div class="welcome-kicker">WE FUNDED TRADER · reward program</div>
       <h1>Rewards Center</h1>
       <p class="muted">Earn rewards and every approved reward is added directly to your WFT Wallet Balance.</p>
       <a class="btn" href="wallet.html">View Wallet Balance</a>
@@ -1698,7 +1698,7 @@ body .btn-secondary *{color:#0a1a33!important}
   </div>
 </section>
 
-<div class="footer-note">WE FUNDED TRADER • CLIENT PORTAL</div>
+<div class="footer-note">We Funded Trader • client portal</div>
 </div>
 </main>
 

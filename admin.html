@@ -49,7 +49,7 @@ button{cursor:pointer}
   animation:spin .8s linear infinite;margin:20px auto;
 }
 @keyframes spin{to{transform:rotate(360deg)}}
-#deniedText{color:#ff8792;max-width:500px;line-height:1.6}
+#deniedText{color:#b02a2a;max-width:500px;line-height:1.6}
 .layout{display:flex;min-height:100vh}
 .sidebar{
   width:245px;background:#0c1423;border-right:1px solid var(--border);
@@ -60,7 +60,7 @@ button{cursor:pointer}
 .logo small{display:block;font-size:10px;color:var(--muted);letter-spacing:3px;margin-top:5px}
 .nav-label{
   padding:12px;color:#a8b8cc;font-size:10px;font-weight:700;
-  letter-spacing:1.5px;text-transform:uppercase;
+  letter-spacing:0;text-transform:none;
 }
 .nav-btn{
   width:100%;display:flex;align-items:center;gap:12px;
@@ -130,7 +130,7 @@ button{cursor:pointer}
 table{width:100%;border-collapse:collapse;min-width:650px}
 th{
   text-align:left;color:#5a6a82;font-size:10px;
-  letter-spacing:.6px;text-transform:uppercase;
+  letter-spacing:0;text-transform:none;
   padding:12px 10px;border-bottom:1px solid var(--border);
 }
 td{
@@ -408,14 +408,14 @@ body .btn-secondary *{color:#0a1a33!important}
 #page-certificates .cert-panel-heading>span{width:48px;height:48px;border-radius:12px;background:linear-gradient(145deg,#f3f5f9,#e9eef7);box-shadow:inset 0 0 0 1px #c7d9f4}
 #page-certificates .cert-payout .cert-panel-heading>span{background:linear-gradient(145deg,#fff9e9,#f5e9c9);box-shadow:inset 0 0 0 1px #e8d5a5}
 #page-certificates .cert-auto-detail{position:relative;z-index:1;min-height:88px;padding:15px;border:1px solid #e0e8f2;border-radius:8px;background:rgba(255,255,255,.86);color:#5a6a82;font-size:12px;line-height:1.65}
-#page-certificates .cert-auto-detail strong{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#0a1a33}
+#page-certificates .cert-auto-detail strong{font-size:11px;letter-spacing:0;text-transform:none;color:#0a1a33}
 #page-certificates .cert-payout .cert-auto-detail strong{color:#9b7628}
 #page-certificates .cert-type-pill{position:relative;z-index:1;padding:7px 12px;border-radius:5px;background:#e9eef7;color:#0a1a33;letter-spacing:1px}
 #page-certificates .cert-type-pill.payout{background:#fbf3df;color:#87651f}
 #page-certificates .panel:has(#issuedCertificatesTable){border:1px solid #dce5f1;border-radius:12px;box-shadow:0 10px 26px rgba(3,12,28,.1)}
 #page-certificates .panel-head h3{font-family:Georgia,"Times New Roman",serif;font-size:18px;color:#0a1a33}
 #page-certificates #certificateTypeFilter{min-height:38px;padding:0 12px;border:1px solid #c4cfdf;border-radius:8px;background:#fff;color:#0a1a33;font-weight:600}
-#page-certificates table thead th{font-size:10px;letter-spacing:.8px;text-transform:uppercase}
+#page-certificates table thead th{font-size:10px;letter-spacing:0;text-transform:none}
 @media(max-width:760px){#page-certificates .page-heading{padding:19px}#page-certificates .page-heading h1{font-size:25px}#page-certificates .cert-panel{padding:18px}}
 </style>
 
@@ -442,7 +442,7 @@ body .btn-secondary *{color:#0a1a33!important}
   <div class="layout">
 
     <aside class="sidebar" id="sidebar">
-      <div class="logo">WE FUNDED TRADER<small>ADMIN CONTROL CENTER</small></div>
+      <div class="logo">WE FUNDED TRADER<small>Admin control center</small></div>
 
       <div class="nav-label">Main Menu</div>
       <button class="nav-btn active" data-page="overview" onclick="goPage('overview',this)">
@@ -500,10 +500,10 @@ body .btn-secondary *{color:#0a1a33!important}
           <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
           <div>
             <h2 id="topTitle">Overview</h2>
-            <div class="top-meta">WE FUNDED TRADER • ADMIN</div>
+            <div class="top-meta">WE FUNDED TRADER • admin</div>
           </div>
         </div>
-        <div class="admin-pill">● ADMIN VERIFIED</div>
+        <div class="admin-pill">● Admin verified</div>
       </header>
 
       <div class="content">
@@ -702,7 +702,7 @@ body .btn-secondary *{color:#0a1a33!important}
 
           <div class="panel">
             <div class="panel-head"><h3>Payout Requests</h3></div>
-            <div id="payoutDemoNotice" style="display:none;padding:12px 16px 0;color:#d6ad55;font-size:11px;font-weight:700;letter-spacing:.08em">SAMPLE PAYOUT LIST · FICTIONAL ENTRIES · LIVE PAYOUT RECORDS ARE UNCHANGED</div>
+            <div id="payoutDemoNotice" style="display:none;padding:12px 16px 0;color:#d6ad55;font-size:11px;font-weight:700;letter-spacing:.08em">Sample payout list · fictional entries · live payout records are unchanged</div>
             <div id="payoutDemoBanner" style="display:none;margin:12px 16px 0;padding:10px 12px;border:1px solid #d6ad55;border-radius:10px;color:#d6ad55;background:rgba(214,173,85,.08)">SAMPLE PAYOUT LIST — 25 Pending, 17 Approved, 6 Rejected (48 total). Names and amounts are illustrative only; live payout records and payments are unchanged.</div>
             <div id="payoutStatusFilters" style="display:flex;gap:8px;flex-wrap:wrap;padding:14px 16px 4px">
               <button type="button" class="btn small" data-payout-filter="all" onclick="setPayoutFilter('all')">All <span id="payoutCountAll">0</span></button>
@@ -881,12 +881,12 @@ body .btn-secondary *{color:#0a1a33!important}
             <div class="panel cert-panel">
               <div class="cert-panel-heading"><span>🏆</span><div><h3>Challenge Pass Certificate</h3><p>Official recognition for a verified 1-Step challenge pass</p></div></div>
               <div class="cert-auto-detail"><strong>Automatic trigger</strong><span>Created when Admin approves the trader's Challenge Pass Request after WFT pass verification.</span></div>
-              <span class="cert-type-pill">CHALLENGE</span>
+              <span class="cert-type-pill">Challenge</span>
             </div>
             <div class="panel cert-panel cert-payout">
               <div class="cert-panel-heading"><span>💳</span><div><h3>Payout Certificate</h3><p>Official confirmation of a completed trader payout</p></div></div>
               <div class="cert-auto-detail"><strong>Automatic trigger</strong><span>Created only when an approved payout request changes to Paid. A transaction hash is required by the payout review process.</span></div>
-              <span class="cert-type-pill payout">PAYOUT</span>
+              <span class="cert-type-pill payout">Payout</span>
             </div>
           </div>
           <div class="panel"><div class="panel-head"><h3>Recently Issued Certificates</h3><select id="certificateTypeFilter" onchange="loadIssuedCertificates()"><option value="all">All</option><option value="challenge">Challenge</option><option value="payout">Payout</option><option value="achievement">Other</option></select></div>
@@ -1020,7 +1020,7 @@ body .btn-secondary *{color:#0a1a33!important}
         </section>
       </div>
 
-      <div class="footer-note">WE FUNDED TRADER • ADMIN CONTROL CENTER</div>
+      <div class="footer-note">WE FUNDED TRADER • admin control center</div>
     </main>
   </div>
 </div>
