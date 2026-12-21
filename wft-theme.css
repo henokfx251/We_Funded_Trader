@@ -481,6 +481,19 @@ html body #page-certificate .welcome :is(p,.muted,.small){color:var(--wft-on-nav
 html body #page-payout .payout-program-mark{display:none!important}
 html body :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--wft-gold)!important;outline-offset:2px!important}
 html body :is(.hero,.corridor,.final-cta,footer,header:not(.topbar),.sidebar) :is(a,button):focus-visible{outline-color:#fff!important}
+/* ---------- elevation: inner pages ---------- */
+html body.page-checkout{background:linear-gradient(180deg,var(--wft-navy) 0,var(--wft-navy-2) 230px,var(--wft-paper) 230px)!important;background-repeat:no-repeat!important;min-height:100vh}
+html body.page-checkout .container{margin-top:28px;border-radius:16px!important;border-top:4px solid var(--wft-gold)!important;box-shadow:0 24px 56px rgba(10,26,51,.28)!important}
+html body.page-checkout .container>h2{font-size:26px}
+html body.page-wallet main>.card:first-child{background:linear-gradient(115deg,var(--wft-navy-3),var(--wft-navy) 70%)!important;border:1px solid var(--wft-navy-line)!important;border-left:4px solid var(--wft-gold)!important;box-shadow:0 16px 36px rgba(10,26,51,.22)!important}
+html body.page-wallet main>.card:first-child :is(h1,.balance){color:#fff!important}
+html body.page-wallet main>.card:first-child .balance{color:var(--wft-gold)!important;font-size:clamp(40px,6vw,60px)}
+html body.page-wallet main>.card:first-child :is(.muted,p){color:var(--wft-on-navy-muted)!important}
+html body.page-wallet main>.card:first-child .btn{background:var(--wft-gold)!important;color:var(--wft-navy)!important;border:0!important}
+html body .overview-stats .stat-card{position:relative;box-shadow:inset 0 3px 0 var(--wft-gold),var(--wft-shadow)!important;padding-top:20px}
+html body .overview-stats .stat-card h2{font-size:30px;letter-spacing:-.02em}
+html body .overview-stats .stat-card:nth-child(n+3){box-shadow:inset 0 3px 0 var(--wft-navy),var(--wft-shadow)!important}
+html body #page-overview .welcome.dashboard-welcome{border-left:4px solid var(--wft-gold)!important}
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
   html body *,html body *::before,html body *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
