@@ -1026,7 +1026,7 @@ body .btn-secondary *{color:#0a1a33!important}
   <a class="nav-btn" href="giveaway.html"><span class="ico">🎁</span>Giveaway</a>
   <a class="nav-btn" href="customer-rewards.html" data-page="reward"><span class="ico">★</span>Rewards</a>
   <a class="nav-btn" href="customer-affiliate.html" data-page="affiliate"><span class="ico">♧</span>Affiliate</a>
-  <a class="nav-btn" href="customer-support.html" data-page="support"><span class="ico">✉</span>Support & FAQ</a>
+  <a class="nav-btn" href="customer-support.html" data-page="support"><span class="ico">✉</span>Support &amp; FAQ</a>
 
   <div class="nav-label">Account</div>
   <a class="nav-btn" href="customer-settings.html" data-page="settings"><span class="ico">⚙</span>Settings</a>
@@ -1041,7 +1041,7 @@ body .btn-secondary *{color:#0a1a33!important}
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
     <h2 id="topTitle">Overview</h2>
   </div>
-  <div class="topbar-search" role="search"><span class="dashboard-search-icon" aria-hidden="true">⌕</span><input id="dashboardSearch" type="search" placeholder="Search dashboard menu..." aria-label="Search dashboard menu" aria-autocomplete="list" aria-controls="dashboardSearchResults" aria-expanded="false" autocomplete="off"><div id="dashboardSearchResults" class="dashboard-search-results" role="listbox" aria-label="Dashboard menu results" hidden></div></div>
+  <div class="topbar-search" role="search"><span class="dashboard-search-icon" aria-hidden="true">⌕</span><input id="dashboardSearch" type="search" role="combobox" placeholder="Search dashboard menu..." aria-label="Search dashboard menu" aria-autocomplete="list" aria-controls="dashboardSearchResults" aria-expanded="false" autocomplete="off"><div id="dashboardSearchResults" class="dashboard-search-results" role="listbox" aria-label="Dashboard menu results" hidden></div></div>
   <div class="top-right">
     <span id="profileEmailTop"></span>
     <div class="avatar" id="avatar">T</div>
@@ -1241,13 +1241,13 @@ body .btn-secondary *{color:#0a1a33!important}
     <div class="panel">
       <h3>Personal Information</h3>
       <div class="form-grid">
-        <div><label for="kycFullName">Full Legal Name</label><input id="kycFullName" required maxlength="120"></div>
-        <div><label for="kycCountry">Country</label><input id="kycCountry" required maxlength="100"></div>
-        <div><label for="kycNationality">Nationality</label><input id="kycNationality" required maxlength="100"></div>
+        <div><label for="kycFullName">Full Legal Name</label><input type="text" id="kycFullName" required maxlength="120"></div>
+        <div><label for="kycCountry">Country</label><input type="text" id="kycCountry" required maxlength="100"></div>
+        <div><label for="kycNationality">Nationality</label><input type="text" id="kycNationality" required maxlength="100"></div>
         <div><label for="kycDob">Date of Birth</label><input id="kycDob" type="date" required></div>
         <div><label for="kycPhone">Phone Number</label><input id="kycPhone" type="tel" required maxlength="30"></div>
-        <div><label for="kycState">State / Region</label><input id="kycState" required maxlength="100"></div>
-        <div><label for="kycCity">City</label><input id="kycCity" required maxlength="100"></div>
+        <div><label for="kycState">State / Region</label><input type="text" id="kycState" required maxlength="100"></div>
+        <div><label for="kycCity">City</label><input type="text" id="kycCity" required maxlength="100"></div>
         <div>
           <label for="kycDocumentType">Document Type</label>
           <select id="kycDocumentType" required>
@@ -1409,11 +1409,11 @@ body .btn-secondary *{color:#0a1a33!important}
       <div class="grid-2 payout-preview-grid">
         <div class="payout-preview-box">
           <label for="payoutAccountProfit">Account Profit</label>
-          <input id="payoutAccountProfit" readonly placeholder="$0.00">
+          <input type="text" id="payoutAccountProfit" readonly placeholder="$0.00">
         </div>
         <div class="payout-preview-box">
           <label for="payoutTraderShare">Your Estimated Share</label>
-          <input id="payoutTraderShare" readonly placeholder="Select an account">
+          <input type="text" id="payoutTraderShare" readonly placeholder="Select an account">
         </div>
       </div>
 
@@ -1428,7 +1428,7 @@ body .btn-secondary *{color:#0a1a33!important}
         </div>
         <div>
           <label for="payoutWallet">USDT Wallet Address</label>
-          <input id="payoutWallet" required minlength="20" maxlength="120" placeholder="Enter your USDT wallet address">
+          <input type="text" id="payoutWallet" required minlength="20" maxlength="120" placeholder="Enter your USDT wallet address">
         </div>
       </div>
 
@@ -1570,7 +1570,7 @@ body .btn-secondary *{color:#0a1a33!important}
   </div>
   <div class="panel">
     <h3>Your Referral Link</h3>
-    <input id="referralLink" readonly>
+    <input type="text" id="referralLink" readonly>
     <div class="btn-row">
       <button class="btn" type="button" id="copyReferralBtn">Copy Referral Link</button>
     </div>
@@ -1590,7 +1590,7 @@ body .btn-secondary *{color:#0a1a33!important}
         <option value="BEP20">BEP20</option>
       </select>
       <label for="affiliatePayoutWallet">Wallet Address</label>
-      <input id="affiliatePayoutWallet" required minlength="20" maxlength="120">
+      <input type="text" id="affiliatePayoutWallet" required minlength="20" maxlength="120">
       <button class="btn" type="submit">Request Affiliate Payout</button>
     </form>
     <div id="affiliatePayoutHistory" class="empty">Loading affiliate payouts...</div>
@@ -1600,7 +1600,7 @@ body .btn-secondary *{color:#0a1a33!important}
 <!-- SUPPORT -->
 <section class="page" id="page-support">
   <div class="welcome">
-    <h1>Support & FAQ</h1>
+    <h1>Support &amp; FAQ</h1>
     <p class="muted">Get help from the WFT team, submit a support ticket, and follow its progress.</p>
   </div>
   <div class="info-card" style="margin-bottom:16px">
@@ -1670,13 +1670,13 @@ body .btn-secondary *{color:#0a1a33!important}
     <h3>Personal Profile</h3>
     <form id="profileForm">
       <div class="form-grid">
-        <div><label for="profileFullName">Full Name</label><input id="profileFullName" maxlength="120"></div>
+        <div><label for="profileFullName">Full Name</label><input type="text" id="profileFullName" maxlength="120"></div>
         <div><label for="profileEmail">Email Address</label><input id="profileEmail" type="email" readonly></div>
-        <div><label for="profileNationality">Nationality</label><input id="profileNationality" maxlength="100"></div>
+        <div><label for="profileNationality">Nationality</label><input type="text" id="profileNationality" maxlength="100"></div>
         <div><label for="profileDob">Date of Birth</label><input id="profileDob" type="date"></div>
         <div><label for="profilePhone">Phone</label><input id="profilePhone" type="tel" maxlength="30"></div>
-        <div><label for="profileState">State / Region</label><input id="profileState" maxlength="100"></div>
-        <div><label for="profileCity">City</label><input id="profileCity" maxlength="100"></div>
+        <div><label for="profileState">State / Region</label><input type="text" id="profileState" maxlength="100"></div>
+        <div><label for="profileCity">City</label><input type="text" id="profileCity" maxlength="100"></div>
       </div>
       <div class="btn-row"><button class="btn" type="submit">Save Profile</button></div>
     </form>

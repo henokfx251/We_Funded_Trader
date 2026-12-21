@@ -605,7 +605,7 @@ body .btn-secondary *{color:#0a1a33!important}
             <div class="panel-head">
               <h3>All Orders</h3>
               <div class="toolbar">
-                <input id="orderSearch" placeholder="Search order / user..." oninput="renderOrders()">
+                <input type="text" id="orderSearch" placeholder="Search order / user..." oninput="renderOrders()">
                 <select id="orderFilter" onchange="renderOrders()">
                   <option value="">All statuses</option>
                   <option value="pending">Awaiting Payment</option>
@@ -670,7 +670,7 @@ body .btn-secondary *{color:#0a1a33!important}
             <div class="panel-head">
               <h3>All Trading Accounts</h3>
               <div class="toolbar">
-                <input id="accountSearch" placeholder="Search account / user..." oninput="renderAccounts()">
+                <input type="text" id="accountSearch" placeholder="Search account / user..." oninput="renderAccounts()">
               </div>
             </div>
             <div class="table-wrap">
@@ -760,7 +760,7 @@ body .btn-secondary *{color:#0a1a33!important}
           <div class="panel">
             <div class="panel-head"><h3>Customer Tickets</h3>
               <div class="toolbar">
-                <input id="supportTicketSearch" placeholder="Search by ticket ID, subject, or customer..." oninput="renderSupportTickets()">
+                <input type="text" id="supportTicketSearch" placeholder="Search by ticket ID, subject, or customer..." oninput="renderSupportTickets()">
                 <select id="supportTicketFilter" onchange="renderSupportTickets()">
                   <option value="">All statuses</option>
                   <option value="open">Open</option>
@@ -1000,7 +1000,7 @@ body .btn-secondary *{color:#0a1a33!important}
             <div class="stat-card"><div class="stat-label">Progress to $125</div><div class="stat-value" id="wftAffiliateProgress">$0.00 / $125</div></div>
           </div>
           <div class="panel">
-            <div class="panel-head"><h3>WFT Affiliate Accounts & Referred Customers</h3></div>
+            <div class="panel-head"><h3>WFT Affiliate Accounts &amp; Referred Customers</h3></div>
             <div class="table-wrap">
               <table>
                 <thead><tr><th>Affiliate</th><th>Referral Code</th><th>Registered</th><th>Paid Buyers</th><th>Paid Order Revenue</th><th>Commission</th><th>Progress</th></tr></thead>
