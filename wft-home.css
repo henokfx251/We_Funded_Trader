@@ -335,3 +335,94 @@ html body .promo-side strong{color:var(--wft-gold)!important}
 html body .promo-side small{color:var(--wft-on-navy-muted)!important}
 html body .promo-side .btn-primary{background:var(--wft-gold)!important;color:var(--wft-navy)!important}
 html body .promo .promo-side a.btn.btn-primary{background:var(--wft-gold)!important;background-image:none!important;color:var(--wft-navy)!important}
+
+/* =====================================================================
+   Modern layer: precision-instrument look (palette unchanged)
+   ===================================================================== */
+/* glass header */
+html body header:not(.topbar):not(.brand){background:rgba(26,56,102,.82)!important;-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.08)!important}
+/* hero: bigger, tighter type */
+.hero h1{font-size:clamp(44px,7vw,92px);line-height:.98;letter-spacing:-.045em}
+.hero .hero-grid{align-items:end}
+.hero{padding-bottom:clamp(96px,11vw,150px)}
+/* corridor draws itself once */
+@keyframes wft-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wft-pop{from{opacity:0}to{opacity:1}}
+.corridor-track .zone-gain,.corridor-track .zone-loss{animation:wft-draw 1.1s cubic-bezier(.2,.7,.2,1) .25s both}
+.corridor-scale .mark{animation:wft-pop .6s ease .9s both}
+.corridor-steps li{animation:wft-pop .6s ease 1.1s both}
+/* key facts ledger overlaps hero edge */
+.facts-wrap{position:relative;z-index:5;margin-top:calc(-1 * clamp(52px,6vw,76px))}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;background:var(--wft-card);border:1px solid var(--wft-line);border-radius:18px;box-shadow:0 24px 60px rgba(10,26,51,.16);overflow:hidden}
+.facts>div{padding:22px 26px;border-left:1px solid var(--wft-line)}
+.facts>div:first-child{border-left:0}
+.facts dt{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--wft-muted)}
+.facts dd{margin:0;font-size:15px;color:var(--wft-body);font-variant-numeric:tabular-nums}
+.facts dd b{white-space:nowrap;font-size:clamp(24px,2.7vw,36px);font-stretch:112%;font-weight:800;letter-spacing:-.03em;color:var(--wft-ink)}
+.facts>div:first-child dd b{color:var(--wft-gold-deep)}
+.promo-wrap{padding-top:clamp(28px,4vw,44px)}
+/* section headings: title left, copy right, gold rule */
+.section-heading{max-width:none;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:clamp(24px,5vw,72px);align-items:end;padding-top:22px;position:relative}
+.section-heading::before{content:"";position:absolute;top:0;left:0;width:56px;height:4px;border-radius:2px;background:var(--wft-gold)}
+.section-heading h2{font-size:clamp(32px,4.6vw,58px);line-height:1.02;letter-spacing:-.04em;margin:0}
+.section-heading p{margin:0;padding-bottom:6px}
+.section{padding:clamp(72px,9vw,128px) 0}
+/* programs: bento */
+#challenges .challenge-types{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+#challenges .challenge-card.featured{grid-column:1/3;grid-row:1/4;display:flex;flex-direction:column;justify-content:flex-end;min-height:440px;padding:clamp(28px,3.4vw,44px);border-radius:24px;position:relative;overflow:hidden}
+#challenges .challenge-card.featured::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 44px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/44px 100%;-webkit-mask-image:linear-gradient(160deg,#000,transparent 70%);mask-image:linear-gradient(160deg,#000,transparent 70%)}
+#challenges .challenge-card.featured>*{position:relative;grid-column:auto}
+#challenges .challenge-card.featured h3{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.03em;margin-bottom:18px}
+#challenges .challenge-card.featured .from-price b{font-size:clamp(48px,6vw,76px);letter-spacing:-.04em}
+#challenges .challenge-card.featured .btn{grid-column:auto;grid-row:auto;align-self:flex-start;margin-top:8px}
+#challenges .challenge-card:not(.featured){border-radius:18px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+#challenges .challenge-card:not(.featured):hover{transform:translateY(-3px);border-color:var(--wft-gold)!important;box-shadow:0 14px 32px rgba(10,26,51,.12)}
+#challenges .challenge-card:not(.featured) h3{font-size:19px;margin-bottom:8px}
+#challenges .challenge-card:not(.featured) .from-price b{font-size:28px}
+#challenges .challenge-card:not(.featured) p{font-size:14px;margin-bottom:18px}
+/* account sizes: flat ledger tiles */
+.account-card{border-radius:18px;padding:26px 24px}
+.account-card .account-size{font-size:clamp(30px,3.2vw,42px);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.account-card.featured{background:var(--wft-navy)!important;border-color:var(--wft-navy)!important}
+.account-card.featured .account-size{color:#fff!important}
+.account-card.featured>p,.account-card.featured .small-note{color:var(--wft-gold)!important}
+.account-card.featured .btn{background:var(--wft-gold)!important;color:var(--wft-navy)!important}
+/* payouts: big split numerals */
+#payouts .challenge-types>.card{border-radius:20px}
+#payouts .challenge-types>.card :is(h2,h3,.big,.percent,.payout-percent){letter-spacing:-.04em}
+/* terminal on a navy band */
+#wft-terminal{background:var(--wft-navy)!important}
+#wft-terminal .section-heading h2{color:#fff}
+#wft-terminal .section-heading p{color:var(--wft-on-navy-muted)}
+#wft-terminal .section-heading::before{background:var(--wft-gold)}
+/* how it works: connected sequence */
+.steps{position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:46px;height:2px;background:repeating-linear-gradient(90deg,var(--wft-line-strong) 0 8px,transparent 8px 16px);z-index:0}
+.step-card{position:relative;z-index:1;border-radius:20px}
+/* FAQ: sticky question on the left, answers on the right */
+#faq>.container{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+#faq .section-heading{display:block;position:sticky;top:104px}
+#faq .section-heading h2{margin-bottom:18px}
+#faq .faq-list{max-width:none}
+.faq-item{border-radius:14px}
+/* final CTA */
+.final-cta{border-radius:28px}
+@media (max-width:1000px){
+  .section-heading{grid-template-columns:1fr;row-gap:14px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts>div:nth-child(3){border-left:0}
+  .facts>div:nth-child(n+3){border-top:1px solid var(--wft-line)}
+  #challenges .challenge-types{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #challenges .challenge-card.featured{grid-column:1/-1;grid-row:auto;min-height:320px}
+  #faq>.container{grid-template-columns:1fr}
+  #faq .section-heading{position:static}
+  .steps::before{display:none}
+}
+@media (max-width:620px){
+  .facts>div{padding:16px 18px}
+  #challenges .challenge-types{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.corridor-track .zone-gain,.corridor-track .zone-loss,.corridor-scale .mark,.corridor-steps li{animation:none}}
+#challenges .challenge-card.featured{text-align:left;align-items:flex-start}
+#challenges .challenge-card.featured .from-price{justify-content:flex-start}
+html body .account-card.featured a.btn{background:var(--wft-gold)!important;background-image:none!important;color:var(--wft-navy)!important;border-color:var(--wft-gold)!important}
