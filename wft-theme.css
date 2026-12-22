@@ -498,3 +498,20 @@ html body #page-overview .welcome.dashboard-welcome{border-left:4px solid var(--
 @media (prefers-reduced-motion:reduce){
   html body *,html body *::before,html body *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
+
+/* ---------- mode toggle button ---------- */
+.wft-mode-toggle{width:auto!important;height:auto!important;left:auto!important;margin:0!important;position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--wft-line-strong);background:#fff;color:#0e1a2e;font:700 13px/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 8px 24px rgba(10,26,51,.22)}
+.wft-mode-toggle:hover{border-color:var(--wft-gold)}
+.wft-mode-toggle span:first-child{font-size:16px;color:var(--wft-gold-deep)}
+
+/* ---------- dark mode ---------- */
+html[data-theme="dark"]{color-scheme:dark;--wft-paper:#0c1626;--wft-card:#14233b;--wft-line:#26395a;--wft-line-strong:#35507d;--wft-ink:#edf2fa;--wft-body:#c4d0e3;--wft-muted:#93a5c2;--wft-gold-soft:#34290f;--wft-gold-deep:#f0c460;--wft-action:#e6b340;--wft-action-hover:#f0c460;--wft-action-soft:#1d3257}
+html[data-theme="dark"] body{background:var(--wft-paper)!important;color:var(--wft-body)!important}
+html[data-theme="dark"] .wft-mode-toggle{background:#14233b;color:#edf2fa;border-color:#35507d}
+html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-bg1.wft-dk-bg1{background-color:#14233b!important}
+html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-bg2.wft-dk-bg2{background-color:#0f1d33!important}
+html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-bd.wft-dk-bd{border-color:#2a3f62!important}
+html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-fg.wft-dk-fg{color:#edf2fa!important;-webkit-text-fill-color:#edf2fa!important}
+html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-fg2.wft-dk-fg2{color:#a9b8d0!important;-webkit-text-fill-color:#a9b8d0!important}
+html[data-theme="dark"] :is(input,select,textarea)::placeholder{color:#7f92b0!important}
+html[data-theme="dark"]{background:#0c1626!important}
