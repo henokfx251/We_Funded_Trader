@@ -515,3 +515,4 @@ html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-fg.wft-dk-fg{color:#edf2fa!i
 html[data-theme="dark"] :is(body,#wft-dk-x) .wft-dk-fg2.wft-dk-fg2{color:#a9b8d0!important;-webkit-text-fill-color:#a9b8d0!important}
 html[data-theme="dark"] :is(input,select,textarea)::placeholder{color:#7f92b0!important}
 html[data-theme="dark"]{background:#0c1626!important}
+@media (max-width:620px){.wft-mode-toggle{padding:11px 13px!important;right:12px!important;bottom:12px!important}.wft-mode-toggle span:last-child{display:none}}
