@@ -3,8 +3,8 @@
    navigation, sections, or text: blue surfaces must retain white text. */
 :root{
   color-scheme:light;
-  --wft-blue:#0a1a33;
-  --wft-blue-hover:#183259;
+  --wft-blue:#1a3866;
+  --wft-blue-hover:#2a5188;
   --wft-ink:#0e1a2e;
   --wft-muted:#5a6a82;
   --wft-border:#dbe3ee;
