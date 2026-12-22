@@ -584,6 +584,22 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 <link rel="stylesheet" href="wft-layout-refresh.css?v=1">
 <link rel="stylesheet" href="wft-theme.css?v=1">
 <script src="wft-mode.js"></script>
+<style id="wft-result-style">
+.wft-result{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 12px;padding:14px 18px;border-radius:14px;border:1px solid #28436f;border-left-width:5px}
+.wft-result[hidden]{display:none}
+.wft-result-text{display:grid;gap:3px;min-width:0}
+.wft-result-text strong{font-size:16px;line-height:1.2}
+.wft-result-text span{font-size:13px;line-height:1.5}
+.wft-result-actions{display:flex;gap:8px;flex-wrap:wrap}
+.wft-result-btn{display:inline-flex;align-items:center;min-height:38px;padding:8px 16px;border-radius:10px;font-weight:800;font-size:13px;text-decoration:none;background:#e6b340;color:#1a3866}
+.wft-result-btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.wft-result.passed{background:#fbf1d6;border-color:#ecd48f;border-left-color:#e6b340;color:#5c3f05}
+.wft-result.failed{background:#fdeeee;border-color:#f1c2c2;border-left-color:#d63d3d;color:#8f2020}
+.wft-result.passed .wft-result-btn.ghost,.wft-result.failed .wft-result-btn.ghost{color:inherit}
+.wft-result.failed .wft-result-btn:not(.ghost){background:#1a3866;color:#fff}
+html[data-theme="dark"] .wft-result.passed{background:#34290f;border-color:#6b5420;color:#f6dfa0}
+html[data-theme="dark"] .wft-result.failed{background:#3a1717;border-color:#7a2a2a;color:#f6b4b4}
+</style>
 </head>
 <body class="terminal-locked">
 <header class="top">
@@ -592,6 +608,10 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 </header>
 <section id="terminalAccessGate" role="status" aria-live="polite"><div class="gate-card"><div class="brand">WE FUNDED TRADER</div><h1 id="terminalGateTitle">Account Verification Required</h1><p id="terminalGateMessage">Checking your account access…</p><a id="terminalGateLink" href="dashboard.html">Open Dashboard</a></div></section>
 <main>
+ <div class="wft-result" id="wftResultBanner" role="status" aria-live="polite" hidden>
+  <div class="wft-result-text"><strong id="wftResultTitle"></strong><span id="wftResultBody"></span></div>
+  <div class="wft-result-actions"><a class="wft-result-btn" href="dashboard.html">Open dashboard</a><a class="wft-result-btn ghost" id="wftResultSecondary" href="challenges.html">View challenges</a></div>
+ </div>
  <nav class="view-tabs" aria-label="Terminal views"><button class="view-tab active" data-view="chartView" type="button">TradingView Chart</button><button class="view-tab" data-view="accountView" type="button">Active Account</button><button class="view-tab" data-view="monitorView" type="button">Monitor</button></nav>
  <section class="accountbar terminal-view" id="accountView" hidden><div class="panel account-select"><div class="metric-label">Active account — select one</div><select id="accountSelect"><option>Loading WFT accounts…</option></select><div class="hint" id="accountHint">Your assigned WFT demo account</div></div><div class="panel"><div class="metric-label">Balance</div><div class="metric gold" id="balance">$—</div><div class="hint">Realized account balance</div></div><div class="panel"><div class="metric-label">Equity</div><div class="metric" id="equity">$—</div><div class="hint">Balance + floating P/L</div></div><div class="panel"><div class="metric-label">Floating P/L</div><div class="metric" id="floating">$—</div><div class="hint">Open positions</div></div><div class="panel"><div class="metric-label">Free Margin</div><div class="metric" id="freeMargin">$—</div><div class="hint" id="accountStatus">Account status —</div></div></section>
  <section class="terminal-view chart-screen" id="chartView"><div class="chart-screen-head"><div><div class="chart-screen-title">Market Analysis</div><div class="hint">Search and select Forex, Metals and Crypto markets inside TradingView</div></div><button class="open-trade" id="openTradeBtn" type="button">Open Trade ↓</button></div><section class="panel chartpanel full-chart-panel"><div class="chart-live-label"><span class="live-dot"></span><span id="chartFeedStatus">Connecting to TradingView…</span><button type="button" id="fullscreenChartBtn" class="fullscreen-btn">Full screen ⛶</button></div><div class="wft-timeframe-bar" id="wftTimeframeBar" role="group" aria-label="Chart timeframe"><span>Timeframe</span><button type="button" data-wft-interval="1">1m</button><button type="button" data-wft-interval="5">5m</button><button type="button" data-wft-interval="15" class="active">15m</button><button type="button" data-wft-interval="30">30m</button><button type="button" data-wft-interval="60">1H</button><button type="button" data-wft-interval="240">4H</button><button type="button" data-wft-interval="D">1D</button><button type="button" data-wft-interval="W">1W</button></div><div id="chart" class="chartbox"><div id="tv_chart_container" style="width:100%;height:100%"></div></div></section><div class="chart-footnote">TradingView live chart · Change markets, chart intervals and indicators directly in TradingView.</div><div id="terminalStatus" class="statusline" aria-live="polite"></div></section>
@@ -896,6 +916,32 @@ function closeTradeConfirmation(){ $("tradeConfirmModal").classList.remove("show
 async function closePosition(id){if(!selectedAccount||!isTradableAccount()){message("Only Active accounts can close positions in the simulator.","error");return;}try{const {error}=await db.rpc("wft_virtual_terminal_action",{p_action:"close",p_trading_account_id:selectedAccount,p_symbol:null,p_side:null,p_volume:null,p_stop_loss:null,p_take_profit:null,p_position_id:id});if(error)throw error;message("Position closed successfully at simulated market price.","ok");await loadState(false);}catch(error){message(error.message||"Unable to close this position.","error");}}
 async function cancelPending(id){if(!selectedAccount)return;try{const {error}=await db.rpc("wft_virtual_cancel_limit",{p_trading_account_id:selectedAccount,p_order_id:id});if(error)throw error;message("Pending order cancelled successfully.","ok");await loadState(false);}catch(error){message(error.message||"Unable to cancel pending order.","error");}}
 $("buyBtn").addEventListener("click",()=>setSide("BUY"));$("sellBtn").addEventListener("click",()=>setSide("SELL"));document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));$("executeBtn").addEventListener("click",requestTradeConfirmation);$("accountSelect").addEventListener("change",async e=>{selectedAccount=e.target.value;updateTradePermission();await loadState(true);});document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{activeTab=b.dataset.tab;document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));renderTable();}));$("tradeTable").addEventListener("click",e=>{const close=e.target.closest("[data-close]");const cancel=e.target.closest("[data-cancel]");if(close)closePosition(close.dataset.close);if(cancel)cancelPending(cancel.dataset.cancel);});$("monitorPositionsTable").addEventListener("click",e=>{const close=e.target.closest("[data-monitor-close]");if(close)closePosition(close.dataset.monitorClose);});$("monitorPendingTable").addEventListener("click",e=>{const cancel=e.target.closest("[data-monitor-cancel]");if(cancel)cancelPending(cancel.dataset.monitorCancel);});$("acceptTradeBtn").addEventListener("click",()=>{closeTradeConfirmation();executeTrade();});$("rejectTradeBtn").addEventListener("click",()=>{closeTradeConfirmation();message("Trade rejected. No order was executed.","error");});$("tradeConfirmModal").addEventListener("click",e=>{if(e.target.id==="tradeConfirmModal")closeTradeConfirmation();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("tradeConfirmModal").classList.contains("show"))closeTradeConfirmation();});document.querySelectorAll("[data-view]").forEach(btn=>btn.addEventListener("click",()=>showView(btn.dataset.view)));$("openTradeBtn").addEventListener("click",openTradeScreen);$("tradeSymbolSelect").addEventListener("change",e=>{currentTradeSymbol=e.target.value;manualTradeSymbol=true;$("tradeSymbol").textContent=currentTradeSymbol;renderDemoQuote();message("WFT Demo market selected: "+currentTradeSymbol,"ok");});$("backToChartBtn").addEventListener("click",()=>{manualTradeSymbol=false;showView("chartView");});$("fullscreenChartBtn").addEventListener("click",toggleChartFullscreen);$("cancelTradeBtn").addEventListener("click",()=>{if(busy)return;$("volume").value="0.01";$("sl").value="";$("tp").value="";$("pendingPrice").value="";setMode("market");setSide("BUY");message("Order ticket cleared. No open position was closed.");});document.addEventListener("visibilitychange",async()=>{if(document.visibilityState==="visible"){await loadState(false,true);}});loadAccounts();
+</script>
+<script id="wft-result-script">
+/* Shows a clear Passed / Failed result. Status comes from the WFT server engine; this only displays it. */
+(function(){
+  var el=document.getElementById("challengeStatus");
+  if(!el)return;
+  var box=document.getElementById("wftResultBanner"),t=document.getElementById("wftResultTitle"),b=document.getElementById("wftResultBody"),sec=document.getElementById("wftResultSecondary");
+  function update(){
+    var parts=(el.textContent||"").split("·").map(function(x){return x.trim()});
+    var status=(parts[1]||"").toLowerCase(),kind=parts[0]||"This account";
+    box.classList.remove("passed","failed");
+    if(status==="passed"){
+      box.classList.add("passed");box.hidden=false;
+      t.textContent="Challenge passed";
+      b.textContent=kind+" met its rules. Trading is closed on this account. Check your dashboard for the next step.";
+      sec.textContent="View challenges";sec.href="challenges.html";
+    }else if(status==="failed"){
+      box.classList.add("failed");box.hidden=false;
+      t.textContent="Challenge failed";
+      b.textContent=kind+" breached a rule, so trading is closed. Open Monitor to see which limit was reached, or start a new challenge.";
+      sec.textContent="Start a new challenge";sec.href="challenges.html";
+    }else{box.hidden=true}
+  }
+  new MutationObserver(update).observe(el,{childList:true,characterData:true,subtree:true});
+  update();
+})();
 </script>
 </body>
 </html>
