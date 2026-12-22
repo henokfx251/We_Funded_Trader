@@ -33,10 +33,10 @@
   color-scheme:light;
 
   /* palette */
-  --wft-navy:#0a1a33;
-  --wft-navy-2:#102445;
-  --wft-navy-3:#183259;
-  --wft-navy-line:#28436f;
+  --wft-navy:#1a3866;
+  --wft-navy-2:#214476;
+  --wft-navy-3:#2a5188;
+  --wft-navy-line:#46699d;
   --wft-on-navy:#e9eff8;
   --wft-on-navy-muted:#9fb2cf;
 
@@ -44,8 +44,8 @@
   --wft-gold-deep:#8f6a12;
   --wft-gold-soft:#fbf1d6;
 
-  --wft-action:#0a1a33;
-  --wft-action-hover:#183259;
+  --wft-action:#1a3866;
+  --wft-action-hover:#2a5188;
   --wft-action-soft:#e9eef7;
 
   --wft-paper:#f3f5f9;
@@ -67,8 +67,8 @@
   /* shape */
   --wft-radius:14px;
   --wft-radius-sm:10px;
-  --wft-shadow:0 1px 2px rgba(10,26,51,.05),0 8px 24px rgba(10,26,51,.06);
-  --wft-shadow-lift:0 2px 4px rgba(10,26,51,.06),0 16px 40px rgba(10,26,51,.12);
+  --wft-shadow:0 1px 2px rgba(26,56,102,.05),0 8px 24px rgba(26,56,102,.06);
+  --wft-shadow-lift:0 2px 4px rgba(26,56,102,.06),0 16px 40px rgba(26,56,102,.12);
 
   /* type */
   --wft-font:"Archivo Variable","Archivo","Noto Sans Ethiopic Variable","Noto Sans Ethiopic",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -475,7 +475,7 @@ html body .auth-shell .back{color:var(--wft-on-navy-muted)!important}
 html body .auth-shell .back a{color:var(--wft-gold)!important;font-weight:700}
 html body :is(.card,.panel,.box,main section.card,.hero .card) :is(.muted,.small,small){color:var(--wft-muted)!important}
 html body #page-payout .payout-timing-icon{color:#6f4a07!important}
-html body #page-certificate .welcome{background:linear-gradient(110deg,#183259,#0a1a33 72%,#183259)!important;border-color:#28436f!important}
+html body #page-certificate .welcome{background:linear-gradient(110deg,#2a5188,#1a3866 72%,#2a5188)!important;border-color:#46699d!important}
 html body #page-certificate .welcome h1{color:#fff!important}
 html body #page-certificate .welcome :is(p,.muted,.small){color:var(--wft-on-navy-muted)!important}
 html body #page-payout .payout-program-mark{display:none!important}
@@ -483,9 +483,9 @@ html body :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{o
 html body :is(.hero,.corridor,.final-cta,footer,header:not(.topbar),.sidebar) :is(a,button):focus-visible{outline-color:#fff!important}
 /* ---------- elevation: inner pages ---------- */
 html body.page-checkout{background:linear-gradient(180deg,var(--wft-navy) 0,var(--wft-navy-2) 230px,var(--wft-paper) 230px)!important;background-repeat:no-repeat!important;min-height:100vh}
-html body.page-checkout .container{margin-top:28px;border-radius:16px!important;border-top:4px solid var(--wft-gold)!important;box-shadow:0 24px 56px rgba(10,26,51,.28)!important}
+html body.page-checkout .container{margin-top:28px;border-radius:16px!important;border-top:4px solid var(--wft-gold)!important;box-shadow:0 24px 56px rgba(26,56,102,.28)!important}
 html body.page-checkout .container>h2{font-size:26px}
-html body.page-wallet main>.card:first-child{background:linear-gradient(115deg,var(--wft-navy-3),var(--wft-navy) 70%)!important;border:1px solid var(--wft-navy-line)!important;border-left:4px solid var(--wft-gold)!important;box-shadow:0 16px 36px rgba(10,26,51,.22)!important}
+html body.page-wallet main>.card:first-child{background:linear-gradient(115deg,var(--wft-navy-3),var(--wft-navy) 70%)!important;border:1px solid var(--wft-navy-line)!important;border-left:4px solid var(--wft-gold)!important;box-shadow:0 16px 36px rgba(26,56,102,.22)!important}
 html body.page-wallet main>.card:first-child :is(h1,.balance){color:#fff!important}
 html body.page-wallet main>.card:first-child .balance{color:var(--wft-gold)!important;font-size:clamp(40px,6vw,60px)}
 html body.page-wallet main>.card:first-child :is(.muted,p){color:var(--wft-on-navy-muted)!important}
